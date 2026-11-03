@@ -2,829 +2,1265 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <meta name="description" content="马云开，中国科学院自动化研究所副研究员，研究方向：机器人三维感知、精密自主作业、微装配机器人、具身智能，主持多项国家级科研项目，常年招收实习生。">
-    <meta name="keywords" content="马云开,中科院自动化所,机器人,三维视觉,微装配机器人,具身智能,精密自主作业">
-    <title>马云开 | 中国科学院自动化研究所副研究员 | 机器人三维感知与精密自主作业 </title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', 'Microsoft YaHei', Roboto, Arial, sans-serif;
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>马云开 Yunkai Ma | 中国科学院自动化研究所副研究员 | 机器人三维感知与精密自主作业</title>
+    <meta name="description" content="马云开，中国科学院自动化研究所副研究员，研究方向：机器人三维感知、精密自主作业、微装配机器人、具身智能。主持国家科技重大专项课题、国家重点研发计划子课题、国家自然科学基金青年项目等多项国家级科研项目，发表 IEEE TII/TIE/TASE、ICCV/CVPR/ICRA 等顶刊顶会论文 20 余篇，常年招收实习生。">
+    <meta name="keywords" content="马云开, Yunkai Ma, 中科院自动化所, CASIA, 机器人, 三维视觉, 微装配机器人, 具身智能, 精密自主作业, Embodied Intelligence, Robot 3D Vision">
+    <meta name="author" content="Yunkai Ma">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="马云开 Yunkai Ma | 中国科学院自动化研究所副研究员">
+    <meta property="og:description" content="机器人三维感知与精密自主作业 · 微装配机器人 · 具身智能。主持多项国家级科研项目，发表 IEEE 顶刊与 ICCV/CVPR/ICRA 顶会论文 20 余篇。">
+    <meta property="og:url" content="https://yunkaima.github.io/">
+    <meta property="og:image" content="https://yunkaima.github.io/avatar.png">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary">
+
+    <!-- Theme color (light / dark) -->
+    <meta name="theme-color" content="#f2f5f9" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1522" media="(prefers-color-scheme: dark)">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2320558a'/%3E%3Ctext x='32' y='44' font-size='36' font-family='serif' font-weight='700' text-anchor='middle' fill='%23ffffff'%3E%E9%A9%AC%3C/text%3E%3C/svg%3E">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Yunkai Ma",
+      "alternateName": "马云开",
+      "jobTitle": "Associate Professor",
+      "email": "mailto:yunkai.ma@ia.ac.cn",
+      "image": "https://yunkaima.github.io/avatar.png",
+      "url": "https://yunkaima.github.io/",
+      "sameAs": [
+        "https://scholar.google.com/citations?user=AOiXnrwAAAAJ",
+        "https://orcid.org/0000-0002-7667-1631",
+        "https://ieeexplore.ieee.org/author/37088558940",
+        "https://www.researchgate.net/profile/Yunkai-Ma-2"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Institute of Automation, Chinese Academy of Sciences",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "No. 95 Zhongguancun East Road",
+          "addressLocality": "Beijing",
+          "postalCode": "100190",
+          "addressCountry": "CN"
         }
+      }
+    }
+    </script>
+
+    <style>
+        /* ============ Design tokens ============ */
+        :root {
+            --bg: #f2f5f9;
+            --card: #ffffff;
+            --card-soft: #f6f9fc;
+            --text: #1c2b3a;
+            --text-muted: #5b6b7b;
+            --heading: #16406b;
+            --primary: #2464a4;
+            --primary-strong: #1a4a7c;
+            --primary-soft: #e3eef9;
+            --accent: #3d8fd1;
+            --border: #e2eaf2;
+            --shadow: 0 6px 20px rgba(23, 58, 94, 0.06);
+            --shadow-hover: 0 10px 26px rgba(23, 58, 94, 0.10);
+            --hero-grad: linear-gradient(135deg, #163c63 0%, #2565a5 100%);
+            --chip-bg: #eef4fa;
+            --chip-text: #2b5a86;
+            --badge-top-bg: #fdf3d7;   --badge-top-tx: #8a5a06;
+            --badge-q1-bg: #dcebfd;    --badge-q1-tx: #1d4fa8;
+            --badge-conf-bg: #ece6fb;  --badge-conf-tx: #5b2fc0;
+            --badge-sci-bg: #d9f2e5;   --badge-sci-tx: #0c6b4a;
+            --tag-bg: #eef2f6;         --tag-tx: #54677a;
+        }
+        [data-theme="dark"] {
+            --bg: #0d1522;
+            --card: #16202e;
+            --card-soft: #1a2637;
+            --text: #dce5ef;
+            --text-muted: #94a5b7;
+            --heading: #8ec2ee;
+            --primary: #5aa2e0;
+            --primary-strong: #7cb8ec;
+            --primary-soft: #1b3249;
+            --accent: #63a8dc;
+            --border: #263850;
+            --shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+            --shadow-hover: 0 10px 26px rgba(0, 0, 0, 0.45);
+            --hero-grad: linear-gradient(135deg, #0f2136 0%, #1d436b 100%);
+            --chip-bg: #1c2b3d;
+            --chip-text: #9cc3e8;
+            --badge-top-bg: #3a3018;   --badge-top-tx: #e8c66a;
+            --badge-q1-bg: #16304f;    --badge-q1-tx: #8fc0f5;
+            --badge-conf-bg: #2c2350;  --badge-conf-tx: #c1aefb;
+            --badge-sci-bg: #123327;   --badge-sci-tx: #7fd6ae;
+            --tag-bg: #1b2938;         --tag-tx: #9db0c4;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
 
         body {
-            background-color: #f4f7fc;
-            color: #1e2a3e;
-            line-height: 1.55;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                         "Hiragino Sans GB", "Microsoft YaHei", "HarmonyOS Sans SC",
+                         Roboto, Arial, sans-serif;
+            transition: background 0.25s ease, color 0.25s ease;
+            -webkit-font-smoothing: antialiased;
         }
 
-        .container {
-            max-width: 1300px;
-            margin: 0 auto;
-            padding: 20px 24px;
-        }
+        .container { max-width: 1080px; margin: 0 auto; padding: 20px 22px 40px; }
 
-        /* 语言切换 */
-        .lang-switch {
-            text-align: right;
-            margin-bottom: 12px;
-        }
-        .lang-btn {
-            padding: 6px 18px;
-            background: #2c5282;
-            color: white;
-            border: none;
-            border-radius: 30px;
-            cursor: pointer;
-            font-size: 14px;
-            margin-left: 12px;
-            transition: 0.2s;
-            font-weight: 500;
-        }
-        .lang-btn:hover {
-            background: #1a3a5f;
-            transform: translateY(-1px);
-        }
+        /* ============ Language visibility (body class driven) ============ */
+        body.lang-en .zh { display: none !important; }
+        body.lang-zh .en { display: none !important; }
 
-        /* 多页面导航栏 - 选项卡样式 */
-        .page-nav {
+        /* ============ Hero ============ */
+        .hero {
             display: flex;
+            align-items: center;
+            gap: 36px;
+            background: var(--hero-grad);
+            color: #fff;
+            padding: 42px 40px;
+            border-radius: 24px;
+            margin-bottom: 18px;
+            box-shadow: var(--shadow);
             flex-wrap: wrap;
-            justify-content: center;
-            gap: 8px 18px;
-            background: rgba(255, 255, 255, 0.96);
-            backdrop-filter: blur(8px);
-            border-radius: 50px;
-            padding: 8px 24px;
-            margin-bottom: 30px;
-            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e2edf2;
+            position: relative;
+            overflow: hidden;
         }
-        .nav-tab {
-            background: none;
-            border: none;
-            padding: 8px 0;
-            font-size: 1rem;
-            font-weight: 600;
-            color: #2c5282;
-            cursor: pointer;
-            transition: 0.2s;
-            border-bottom: 3px solid transparent;
-            margin: 0 4px;
+        .hero::after {
+            content: "";
+            position: absolute;
+            right: -80px; top: -80px;
+            width: 320px; height: 320px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0) 70%);
+            pointer-events: none;
         }
-        .nav-tab:hover {
-            color: #2b6cb0;
-            border-bottom-color: #90cdf4;
-        }
-        .nav-tab.active {
-            color: #1e4a76;
-            border-bottom-color: #4299e1;
-        }
-
-        /* 页面容器: 每个页面独立显示/隐藏 */
-        .page {
-            display: none;
-            animation: fadeIn 0.25s ease;
-        }
-        .page.active-page {
-            display: block;
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(8px);}
-            to { opacity: 1; transform: translateY(0);}
-        }
-
-        /* 卡片样式 (复用原风格) */
-        .card {
-            background: white;
-            border-radius: 26px;
-            padding: 28px 32px;
-            margin-bottom: 30px;
-            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
-            border: 1px solid #e9f0f5;
-        }
-        .card h2 {
-            color: #1e4a76;
-            margin-bottom: 22px;
-            padding-bottom: 10px;
-            border-bottom: 3px solid #4299e1;
-            display: inline-block;
-            font-weight: 600;
-            font-size: 1.7rem;
-        }
-        .info-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-            gap: 18px;
-            margin: 20px 0;
-        }
-        .info-item {
-            background: #f8fafc;
-            padding: 12px 16px;
-            border-radius: 20px;
-            border-left: 5px solid #4299e1;
-        }
-        .info-item strong { color: #1e4a76; }
-        ul, ol { margin-left: 24px; margin-top: 12px; }
-        li { margin-bottom: 10px; }
-        .paper-item {
-            background: #f9fbfd;
+        .avatar {
+            width: 152px;
+            height: 200px;
             border-radius: 18px;
-            padding: 14px 16px;
-            margin-bottom: 12px;
-            border-left: 4px solid #4299e1;
+            border: 4px solid rgba(255, 255, 255, 0.85);
+            object-fit: cover;
+            background: #cbd5e0;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+            flex-shrink: 0;
+        }
+        .hero-text { flex: 1; min-width: 260px; }
+        .hero-text h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.5px; }
+        .hero-text .hero-title { font-size: 1.12rem; opacity: 0.92; margin-top: 4px; }
+        .hero-affil { margin-top: 12px; font-size: 0.98rem; opacity: 0.92; line-height: 1.7; }
+        .hero-contacts {
             display: flex;
             flex-wrap: wrap;
-            align-items: baseline;
-            gap: 12px;
-            justify-content: space-between;
+            gap: 8px 22px;
+            margin-top: 14px;
+            font-size: 0.92rem;
         }
-        .paper-title { flex: 1; font-weight: 500; }
-        .patent-item, .software-item, .standard-item {
-            background: #f1f6fa;
-            border-radius: 16px;
-            padding: 10px 16px;
-            margin-bottom: 10px;
-            font-size: 0.95rem;
-        }
-        .link-group {
-            margin-top: 20px;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 14px;
-        }
-        .link-btn {
-            display: inline-block;
-            padding: 8px 20px;
-            background-color: #2c5282;
-            color: white !important;
+        .hero-contacts a, .hero-contacts span.contact-item {
+            color: #eaf3fc;
             text-decoration: none;
-            border-radius: 40px;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+        }
+        .hero-contacts a:hover { text-decoration: underline; }
+        .hero-contacts svg { flex-shrink: 0; opacity: 0.9; }
+        .hero-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+        .hero-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 7px 16px;
+            background: rgba(255, 255, 255, 0.13);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            color: #fff !important;
+            text-decoration: none;
+            border-radius: 999px;
             font-size: 0.85rem;
             font-weight: 500;
             transition: 0.2s;
+            backdrop-filter: blur(4px);
         }
-        .link-btn:hover {
-            background-color: #1a4972;
-            transform: translateY(-2px);
+        .hero-link:hover { background: rgba(255, 255, 255, 0.24); transform: translateY(-1px); }
+
+        /* ============ Sticky nav ============ */
+        .page-nav {
+            position: sticky;
+            top: 10px;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            background: var(--card);
+            background: color-mix(in srgb, var(--card) 88%, transparent);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 18px;
+            padding: 8px 14px;
+            margin-bottom: 26px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
         }
-        .paper-btn {
-            background-color: #2b6b9e;
-            padding: 5px 16px;
-            font-size: 0.75rem;
+        .nav-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            overflow-x: auto;
+            scrollbar-width: none;
         }
-        .avatar-header {
+        .nav-tabs::-webkit-scrollbar { display: none; }
+        .nav-tab {
+            background: none;
+            border: none;
+            padding: 8px 14px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: 0.18s;
+            border-radius: 10px;
+            white-space: nowrap;
+        }
+        .nav-tab:hover { color: var(--primary); background: var(--primary-soft); }
+        .nav-tab.active {
+            color: #fff;
+            background: var(--primary);
+            box-shadow: 0 3px 10px rgba(36, 100, 164, 0.35);
+        }
+        .nav-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+        .theme-btn {
+            width: 36px; height: 36px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            background: var(--card-soft);
+            color: var(--text);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.2s;
+        }
+        .theme-btn:hover { color: var(--primary); border-color: var(--primary); }
+        .lang-toggle {
+            display: inline-flex;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            overflow: hidden;
+            background: var(--card-soft);
+        }
+        .lang-btn {
+            border: none;
+            background: none;
+            padding: 8px 13px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: 0.18s;
+        }
+        .lang-btn.active { background: var(--primary); color: #fff; }
+        .lang-btn:not(.active):hover { color: var(--primary); }
+
+        /* ============ Pages ============ */
+        .page { display: none; animation: fadeIn 0.28s ease; }
+        .page.active-page { display: block; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ============ Cards ============ */
+        .card {
+            background: var(--card);
+            border-radius: 20px;
+            padding: 30px 34px;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+            transition: background 0.25s ease;
+        }
+        .card h2 {
+            color: var(--heading);
+            margin-bottom: 20px;
+            font-weight: 700;
+            font-size: 1.45rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .card h2::before {
+            content: "";
+            display: inline-block;
+            width: 6px;
+            height: 24px;
+            border-radius: 4px;
+            background: linear-gradient(180deg, var(--primary), var(--accent));
+            flex-shrink: 0;
+        }
+        .card h3 {
+            color: var(--heading);
+            font-size: 1.12rem;
+            font-weight: 650;
+            margin: 26px 0 12px;
+        }
+        .card p { margin-bottom: 12px; }
+        .card ul, .card ol { margin: 10px 0 4px 22px; }
+        .card li { margin-bottom: 10px; }
+        a { color: var(--primary); }
+
+        /* ============ Stats strip ============ */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 14px;
+            margin: 20px 0 4px;
+        }
+        .stat {
+            background: var(--card-soft);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 16px 12px;
+            text-align: center;
+        }
+        .stat b {
+            display: block;
+            font-size: 1.65rem;
+            font-weight: 750;
+            color: var(--primary);
+            font-variant-numeric: tabular-nums;
+            line-height: 1.2;
+        }
+        .stat span { font-size: 0.85rem; color: var(--text-muted); }
+
+        /* ============ Timeline ============ */
+        .timeline { position: relative; margin: 6px 0 6px 6px; padding-left: 26px; }
+        .timeline::before {
+            content: "";
+            position: absolute;
+            left: 0; top: 6px; bottom: 6px;
+            width: 2px;
+            background: linear-gradient(180deg, var(--primary), var(--accent));
+            border-radius: 2px;
+            opacity: 0.45;
+        }
+        .tl-item { position: relative; margin-bottom: 18px; }
+        .tl-item:last-child { margin-bottom: 0; }
+        .tl-item::before {
+            content: "";
+            position: absolute;
+            left: -32px; top: 7px;
+            width: 12px; height: 12px;
+            border-radius: 50%;
+            background: var(--card);
+            border: 3px solid var(--primary);
+        }
+        .tl-date {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 0.92rem;
+            font-variant-numeric: tabular-nums;
+        }
+        .tl-body { color: var(--text); margin-top: 2px; }
+        .tl-body .tl-org { font-weight: 600; }
+        .tl-body .tl-note { color: var(--text-muted); font-size: 0.92rem; }
+
+        /* ============ Research interest cards ============ */
+        .interest-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 14px;
+            margin-top: 8px;
+        }
+        .interest {
+            background: var(--card-soft);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 18px 18px 16px;
+            transition: 0.2s;
+        }
+        .interest:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); border-color: var(--primary); }
+        .interest svg { color: var(--primary); margin-bottom: 8px; }
+        .interest b { display: block; color: var(--heading); font-size: 1rem; margin-bottom: 4px; }
+        .interest span { font-size: 0.88rem; color: var(--text-muted); }
+        .chip-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+        .chip {
+            background: var(--chip-bg);
+            color: var(--chip-text);
+            border-radius: 999px;
+            padding: 7px 16px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* ============ Projects ============ */
+        .proj-item {
+            background: var(--card-soft);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 16px 18px;
+            margin-bottom: 12px;
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+        .proj-main { flex: 1; min-width: 240px; }
+        .proj-name { font-weight: 650; }
+        .proj-fund { color: var(--text-muted); font-size: 0.92rem; margin-top: 2px; }
+        .proj-meta { font-size: 0.88rem; color: var(--text-muted); margin-top: 4px; font-variant-numeric: tabular-nums; }
+        .badge-role {
+            flex-shrink: 0;
+            border-radius: 999px;
+            padding: 4px 13px;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+        .badge-pi { background: var(--badge-q1-bg); color: var(--badge-q1-tx); }
+        .badge-co { background: var(--tag-bg); color: var(--tag-tx); }
+        .figure-block { margin-top: 24px; display: grid; gap: 26px; }
+        .figure {
+            text-align: center;
+            width: 100%;
+        }
+        .figure img {
+            width: 100%;
+            max-width: 780px;
+            height: auto;
+            border-radius: 14px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+        }
+        [data-theme="dark"] .figure img { filter: brightness(0.92); }
+        .figure figcaption { margin-top: 10px; font-weight: 600; color: var(--text-muted); font-size: 0.95rem; }
+
+        /* ============ Publications ============ */
+        .pub-year {
+            color: var(--primary);
+            font-size: 1.25rem;
+            font-weight: 750;
+            margin: 26px 0 12px;
+            font-variant-numeric: tabular-nums;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .pub-year::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+        .pub-year:first-child { margin-top: 4px; }
+        .paper-item {
+            background: var(--card-soft);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--primary);
+            border-radius: 14px;
+            padding: 14px 18px;
+            margin-bottom: 12px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px 16px;
+            transition: 0.2s;
+        }
+        .paper-item:hover { box-shadow: var(--shadow-hover); }
+        .paper-main { flex: 1; min-width: 250px; }
+        .paper-note { font-size: 0.86rem; color: var(--text-muted); margin-bottom: 3px; }
+        .paper-title { font-weight: 650; line-height: 1.5; }
+        .paper-venue { font-size: 0.9rem; color: var(--text-muted); margin-top: 3px; }
+        .paper-venue em { font-style: italic; color: var(--chip-text); font-weight: 600; }
+        .paper-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+        .badge {
+            display: inline-block;
+            border-radius: 6px;
+            padding: 2px 9px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+            white-space: nowrap;
+        }
+        .badge-top   { background: var(--badge-top-bg);  color: var(--badge-top-tx); }
+        .badge-q1    { background: var(--badge-q1-bg);   color: var(--badge-q1-tx); }
+        .badge-conf  { background: var(--badge-conf-bg); color: var(--badge-conf-tx); }
+        .badge-sci   { background: var(--badge-sci-bg);  color: var(--badge-sci-tx); }
+        .badge-tag   { background: var(--tag-bg);        color: var(--tag-tx); font-weight: 600; }
+        .paper-link {
+            flex-shrink: 0;
+            display: inline-block;
+            padding: 7px 18px;
+            background: var(--primary);
+            color: #fff !important;
+            text-decoration: none;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+        .paper-link:hover { background: var(--primary-strong); transform: translateY(-1px); }
+
+        /* ============ Patents / software / standards ============ */
+        .patent-item {
+            background: var(--card-soft);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 11px 16px;
+            margin-bottom: 10px;
+            font-size: 0.94rem;
+            display: flex;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        .patent-item .pat-no {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+        }
+
+        /* ============ Lists with markers ============ */
+        .nice-list li {
+            list-style: none;
+            position: relative;
+            padding-left: 22px;
+            margin-bottom: 12px;
+        }
+        .nice-list li::before {
+            content: "";
+            position: absolute;
+            left: 4px; top: 10px;
+            width: 7px; height: 7px;
+            border-radius: 50%;
+            background: var(--accent);
+        }
+
+        /* ============ Recruitment highlight ============ */
+        .recruit-card {
+            background: linear-gradient(135deg, var(--primary-soft), var(--card));
+            border: 1px solid var(--border);
+        }
+        .mail-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 13px 30px;
+            background: var(--primary);
+            color: #fff !important;
+            text-decoration: none;
+            border-radius: 999px;
+            font-size: 1.05rem;
+            font-weight: 700;
+            transition: 0.2s;
+            box-shadow: 0 6px 16px rgba(36, 100, 164, 0.3);
+        }
+        .mail-btn:hover { background: var(--primary-strong); transform: translateY(-2px); }
+        .cta-row { text-align: center; margin-top: 26px; }
+
+        /* ============ Footer ============ */
+        .footer {
+            text-align: center;
+            padding: 30px 0 14px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border);
+            margin-top: 26px;
+            font-size: 0.9rem;
+        }
+
+        /* ============ Back to top ============ */
+        .back-top {
+            position: fixed;
+            right: 26px;
+            bottom: 30px;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1px solid var(--border);
+            background: var(--card);
+            color: var(--primary);
+            cursor: pointer;
+            box-shadow: var(--shadow-hover);
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 32px;
-            background: linear-gradient(135deg, #1e3a5f, #2b6cb0);
-            color: white;
-            padding: 36px 28px;
-            border-radius: 28px;
-            margin-bottom: 30px;
-            flex-wrap: wrap;
-            text-align: center;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(8px);
+            transition: 0.25s;
+            z-index: 200;
         }
-        .avatar {
-            width: 160px;
-            height: 210px;
-            border-radius: 20px;
-            border: 4px solid #ffffffcc;
-            object-fit: cover;
-            background: #cbd5e0;
-        }
-        .footer {
-            text-align: center;
-            padding: 30px 0 20px;
-            color: #5a6e7c;
-            border-top: 1px solid #dce5ec;
-            margin-top: 20px;
-        }
-        .en { display: none; }
-        .zh { display: block; }
+        .back-top.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
+        .back-top:hover { color: #fff; background: var(--primary); }
+
+        /* ============ Responsive ============ */
         @media (max-width: 780px) {
-            .container { padding: 16px; }
-            .card { padding: 20px; }
-            .page-nav { gap: 8px; border-radius: 30px; }
-            .nav-tab { font-size: 0.85rem; padding: 6px 0; }
+            .container { padding: 12px 12px 32px; }
+            .hero { padding: 28px 22px; flex-direction: column; text-align: center; }
+            .hero-text { min-width: 0; }
+            .hero-contacts, .hero-links { justify-content: center; }
+            .card { padding: 22px 20px; }
+            .card h2 { font-size: 1.25rem; }
+            .page-nav { top: 6px; padding: 6px 8px; }
+            .nav-tab { padding: 8px 11px; font-size: 0.88rem; }
+            .stats { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        /* ============ Print ============ */
+        @media print {
+            .page-nav, .back-top, .lang-toggle, .theme-btn, .paper-link, .hero-link { display: none !important; }
+            .hero { color: #000; background: none; box-shadow: none; }
         }
     </style>
 </head>
-<body>
+<body class="lang-zh">
 <div class="container">
-    <!-- 语言切换 -->
-    <div class="lang-switch">
-        <button class="lang-btn" onclick="switchLang('zh')">中文</button>
-        <button class="lang-btn" onclick="switchLang('en')">English</button>
-    </div>
 
-    <div class="page-nav">
-         <!-- 多页面导航栏（选项卡） -->
-        <div class="zh">
-            <button class="nav-tab active" data-page="profile">📄 个人简介</button>
-            <button class="nav-tab" data-page="research">🔬 科学研究</button>
-            <button class="nav-tab" data-page="projects">🚀 科研项目</button>
-            <button class="nav-tab" data-page="publications">📄 论文专著</button>
-            <button class="nav-tab" data-page="tech">⚙️ 科技成果</button>
-            <button class="nav-tab" data-page="honors">🏅 荣誉奖励</button>
-            <button class="nav-tab" data-page="admissions">📢 招生信息</button>
+    <!-- ================= Hero ================= -->
+    <header class="hero">
+        <img src="avatar.png" alt="马云开 Yunkai Ma" class="avatar"
+             onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 152 200%22%3E%3Crect width=%22152%22 height=%22200%22 fill=%22%23cbd5e0%22/%3E%3C/svg%3E';">
+        <div class="hero-text">
+            <div class="zh">
+                <h1>马云开</h1>
+                <div class="hero-title">副研究员</div>
+                <div class="hero-affil">
+                    中国科学院自动化研究所 · 多模态人工智能系统全国重点实验室<br>
+                    智能机器人系统研究团队 · 机器人精密自主作业课题组<br>
+                    研究方向：机器人三维感知 · 精密自主作业 · 具身智能
+                </div>
+            </div>
+            <div class="en">
+                <h1>Yunkai Ma</h1>
+                <div class="hero-title">Associate Professor</div>
+                <div class="hero-affil">
+                    Institute of Automation, Chinese Academy of Sciences (CASIA)<br>
+                    State Key Laboratory of Multimodal Artificial Intelligence Systems<br>
+                    Intelligent Robot Systems Research Team · Autonomous Robotic Operation Group<br>
+                    Research: Robot 3D Perception · Precision Autonomous Operation · Embodied Intelligence
+                </div>
+            </div>
+            <div class="hero-contacts">
+                <a href="mailto:yunkai.ma@ia.ac.cn">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+                    yunkai.ma@ia.ac.cn
+                </a>
+                <span class="contact-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span class="zh">北京市海淀区中关村东路95号，100190</span>
+                    <span class="en">No. 95 Zhongguancun East Road, Beijing 100190, China</span>
+                </span>
+            </div>
+            <div class="hero-links">
+                <a href="https://ia.cas.cn/rcdw/fyjy/202603/t20260325_8174669.html" target="_blank" rel="noopener" class="hero-link">
+                    <span class="zh">中科院自动化所主页</span><span class="en">CASIA Homepage</span>
+                </a>
+                <a href="https://scholar.google.com/citations?user=AOiXnrwAAAAJ&sortby=pubdate" target="_blank" rel="noopener" class="hero-link">Google Scholar</a>
+                <a href="https://orcid.org/0000-0002-7667-1631" target="_blank" rel="noopener" class="hero-link">ORCID</a>
+                <a href="https://ieeexplore.ieee.org/author/37088558940" target="_blank" rel="noopener" class="hero-link">IEEE Xplore</a>
+                <a href="https://www.researchgate.net/profile/Yunkai-Ma-2" target="_blank" rel="noopener" class="hero-link">ResearchGate</a>
+            </div>
         </div>
-        <div class="en">
-            <button class="nav-tab active" data-page="profile">📄 Profile</button>
-            <button class="nav-tab" data-page="research">🔬 Research</button>
-            <button class="nav-tab" data-page="projects">🚀 Projects</button>
-            <button class="nav-tab" data-page="publications">📄 Publications</button>
-            <button class="nav-tab" data-page="tech">⚙️ Tech Achievements</button>
-            <button class="nav-tab" data-page="honors">🏅 Honors & Awards</button>
-            <button class="nav-tab" data-page="admissions">📢 Admissions</button>
+    </header>
+
+    <!-- ================= Sticky navigation ================= -->
+    <nav class="page-nav" aria-label="main navigation">
+        <div class="nav-tabs">
+            <button class="nav-tab active" data-page="profile"><span class="zh">个人简介</span><span class="en">Profile</span></button>
+            <button class="nav-tab" data-page="research"><span class="zh">科学研究</span><span class="en">Research</span></button>
+            <button class="nav-tab" data-page="projects"><span class="zh">科研项目</span><span class="en">Projects</span></button>
+            <button class="nav-tab" data-page="publications"><span class="zh">论文专著</span><span class="en">Publications</span></button>
+            <button class="nav-tab" data-page="tech"><span class="zh">科技成果</span><span class="en">Achievements</span></button>
+            <button class="nav-tab" data-page="honors"><span class="zh">荣誉兼职</span><span class="en">Honors</span></button>
+            <button class="nav-tab" data-page="admissions"><span class="zh">招生信息</span><span class="en">Join Us</span></button>
         </div>
-    </div>
-    
-    <!-- ================= 页面1: 个人简介 ================= -->
+        <div class="nav-actions">
+            <button class="theme-btn" id="theme-toggle" title="切换深浅色 / Toggle theme" aria-label="toggle theme">
+                <svg id="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+                <svg id="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            </button>
+            <div class="lang-toggle" role="group" aria-label="language">
+                <button class="lang-btn active" data-lang="zh" onclick="setLang('zh')">中文</button>
+                <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+    <!-- ================= Page 1: Profile ================= -->
     <div id="page-profile" class="page active-page">
-        <div class="avatar-header">
-            <img src="avatar.png" alt="马云开照片" class="avatar" onerror="this.onerror=null;this.src='https://via.placeholder.com/160x210?text=Photo';">
-            <div class="profile-text">
-                <div class="zh">
-                    <h1>马云开 副研究员</h1>
-                    <p style="font-size:1.1rem;"> 研究方向：机器人精密自主作业、具身智能
-                    <p style="font-size:1.1rem;"> 智能机器人系统研究团队 · 机器人精密自主作业</p>
-                    <p style="font-size:1.1rem;"> 中国科学院自动化研究所 · 多模态人工智能系统全国重点实验室</p>
-                </div>
-                <div class="en">
-                    <h1>Yunkai Ma, Associate Professor</h1>
-                    <p style="font-size:1.1rem;"> Robot System Research Team · Autonomous Robotic Operation</p>
-                    <p style="font-size:1.1rem;"> Institute of Automation, Chinese Academy of Sciences · State Key Lab of Multimodal AI Systems</p>
-                </div>
-            </div>
-        </div>
-
         <div class="card">
             <div class="zh">
-                <h2>📋 个人信息</h2>
-                <div class="info-grid">
-                    <div class="info-item"><strong>姓名：</strong>马云开</div>
-                    <div class="info-item"><strong>职称：</strong>副研究员</div>
-                    <div class="info-item"><strong>邮箱：</strong>yunkai.ma@ia.ac.cn</div>
-                    <div class="info-item"><strong>单位：</strong>中国科学院自动化研究所</div>
-                    <div class="info-item"><strong>地址：</strong>北京市海淀区中关村东路95号</div>
-                    <div class="info-item"><strong>邮编：</strong>100190</div>
-                </div>
-                <h2 style="margin-top: 20px;">📖 个人简介</h2>
-                <p>面向“制造强国”战略需求，长期从事机器人三维感知与精密自主作业研究，提出了多场景高精度感知与智能操作方法，解决了微装配机器人智能控制、FAST靶标三维感知与柔顺拆装、大型舱段自主精密对接、复杂空间曲线焊缝自主焊接等关键技术难题，在国家重大项目中得到应用并获得用户认可；作为项目负责人主持国家科技重大专项课题、国家重点研发计划子课题、国家自然科学基金青年基金等；担任中国人工智能学会智能机器人专委会委员、中国指挥与控制学会无人系统专委会委员；在机器人和自动化领域发表高水平学术论文20余篇，其中以第一/通讯作者身份发表顶刊/顶会15篇，涉及机器人、自动化领域的国际刊物IEEE TII、TIE、TASE、TIM等，人工智能、模式识别领域的国际刊物PR、ESWA、MIR等, 国际顶级会议ICCV、ICRA、CVPR、CASE等；目前已申请国家发明专利20余件，授权10余件，已登记软件著作权10余件，参与制定国家标准1项。</p>
-                <div class="link-group">
-                    <a href="https://ia.cas.cn/rcdw/fyjy/202603/t20260325_8174669.html" target="_blank" class="link-btn">个人主页</a>
-                    <a href="https://scholar.google.com/citations?user=AOiXnrwAAAAJ&sortby=pubdate" target="_blank" class="link-btn">Google 学术</a>
-                    <a href="https://orcid.org/0000-0002-7667-1631" target="_blank" class="link-btn">ORCID</a>
-                    <a href="https://ieeexplore.ieee.org/author/37088558940" target="_blank" class="link-btn">IEEE</a>
-                    <a href="https://www.researchgate.net/profile/Yunkai-Ma-2" target="_blank" class="link-btn">ResearchGate</a>
-                </div>
+                <h2>个人简介</h2>
+                <p>马云开，中国科学院自动化研究所副研究员，长期从事<b>机器人三维感知与精密自主作业</b>研究。面向“制造强国”战略需求，提出了多场景高精度感知与智能操作方法，解决了微装配机器人智能控制、FAST 靶标三维感知与柔顺拆装、大型舱段自主精密对接、复杂空间曲线焊缝自主焊接等关键技术难题，相关成果应用于国家重大工程并获得用户认可。</p>
+                <p>作为项目负责人，主持国家科技重大专项课题、国家重点研发计划子课题、国家自然科学基金青年基金、中国博士后科学基金等项目；担任中国人工智能学会智能机器人专委会委员、中国指挥与控制学会无人系统专委会委员，以及国家自然科学基金委系统评议专家。</p>
+                <p>在机器人与自动化领域发表高水平学术论文 20 余篇，其中以第一/通讯作者发表顶刊顶会论文 15 篇，涵盖 IEEE TII、TIE、TASE、TIM、RAL 等机器人与自动化领域国际权威期刊，PR、ESWA、MIR 等人工智能与模式识别领域期刊，以及 ICCV、CVPR、ICRA、CASE 等国际顶级会议；申请国家发明专利 20 余件（授权 10 余件），登记软件著作权 10 余件，参与制定国家标准 1 项。</p>
             </div>
             <div class="en">
-                <h2>📋 Personal Information</h2>
-                <div class="info-grid">
-                    <div class="info-item"><strong>Name:</strong> Yunkai Ma</div>
-                    <div class="info-item"><strong>Title:</strong> Associate Professor</div>
-                    <div class="info-item"><strong>Email:</strong> yunkai.ma@ia.ac.cn</div>
-                    <div class="info-item"><strong>Affiliation:</strong> State Key Lab of Multimodal AI Systems</div>
-                    <div class="info-item"><strong>Address:</strong> No.95 Zhongguancun East Road, Beijing</div>
-                    <div class="info-item"><strong>Postal Code:</strong> 100190</div>
-                </div>
-                <h2 style="margin-top: 20px;">📖 Biography</h2>
-                <p>Facing the strategic demand of "manufacturing power", engaged in robot 3D perception and autonomous operation, proposed multi-scene high-precision methods, solved key issues: micro-assembly, FAST target, large cabin docking, complex welding. Principal investigator of National Major S&T Projects, NSFC Youth Fund, etc. Committee member of CAAI & CCCC. He has published more than 20 high-level academic papers in the field of robotics and automation, including 15 top journals/conferences as the first correspondent, involving international journals such as IEEE TII, TIE, TASE and TIM in the field of robotics and automation, international journals such as PR, ESWA and MIR in the field of artificial intelligence and pattern recognition, and international conferences such as ICCV, ICRA, CVPR and CASE. At present, it has applied for more than 20 national invention patents, registered more than 10 software copyrights, and participated in the formulation of one national standard.</p>
-                <div class="link-group">
-                    <a href="https://ia.cas.cn/rcdw/fyjy/202603/t20260325_8174669.html" target="_blank" class="link-btn">Homepage</a>
-                    <a href="https://scholar.google.com/citations?user=AOiXnrwAAAAJ&sortby=pubdate" target="_blank" class="link-btn">Google Scholar</a>
-                    <a href="https://orcid.org/0000-0002-7667-1631" target="_blank" class="link-btn">ORCID</a>
-                    <a href="https://ieeexplore.ieee.org/author/37088558940" target="_blank" class="link-btn">IEEE</a>
-                    <a href="https://www.researchgate.net/profile/Yunkai-Ma-2" target="_blank" class="link-btn">ResearchGate</a>
-                </div>
-                <h2 style="margin-top: 28px;">🎓 Education & Career</h2>
-                <ul>
-                    <li>2026.03–Present: Associate Professor, Institute of Automation, CAS</li>
-                    <li>2023.07–2026.02: Postdoctoral Fellow/Assistant Professor, CASIA</li>
-                    <li>2019.09–2023.07: Ph.D. in Computer Applied Technology, UCAS</li>
-                </ul>
+                <h2>Biography</h2>
+                <p>Yunkai Ma is an Associate Professor at the Institute of Automation, Chinese Academy of Sciences (CASIA). His research focuses on <b>robotic 3D perception and precision autonomous operation</b>, aiming to endow robots with high-accuracy perception and intelligent manipulation capabilities for real-world manufacturing. He has proposed a series of methods for multi-scenario high-precision perception and intelligent operation, addressing key technical challenges including intelligent control of micro-assembly robots, 3D perception and compliant assembly/disassembly of FAST telescope targets, autonomous precision docking of large cabin sections, and autonomous welding of complex spatial seams. These technologies have been deployed in national major engineering projects and recognized by end users.</p>
+                <p>He serves as Principal Investigator of projects funded by the National Science and Technology Major Project, the National Key R&D Program of China, the National Natural Science Foundation of China (NSFC Young Scientists Fund), and the China Postdoctoral Science Foundation. He is a committee member of the Intelligent Robotics Committee of the Chinese Association for Artificial Intelligence (CAAI) and of the Unmanned Systems Committee of the Chinese Institute of Command and Control (CICC), and serves as an expert reviewer for the NSFC.</p>
+                <p>He has published more than 20 papers in leading robotics, automation, and AI venues — including IEEE TII, TIE, TASE, TIM, and RAL, as well as PR, ESWA, and MIR, and top international conferences such as ICCV, CVPR, ICRA, and CASE — with 15 as first or corresponding author. He has filed 20+ national invention patents (10+ granted), registered 10+ software copyrights, and contributed to one Chinese national standard.</p>
+            </div>
+            <div class="stats">
+                <div class="stat"><b>20+</b><span class="zh">高水平论文</span><span class="en">Publications</span></div>
+                <div class="stat"><b>15</b><span class="zh">第一/通讯顶刊顶会</span><span class="en">First/Corresponding (Top)</span></div>
+                <div class="stat"><b>20+</b><span class="zh">发明专利（授权10+）</span><span class="en">Patents (10+ granted)</span></div>
+                <div class="stat"><b>10+</b><span class="zh">软件著作权 · 1项国家标准</span><span class="en">Software · 1 National Standard</span></div>
             </div>
         </div>
 
-        <!-- 研究方向 -->
         <div class="card">
-            <div class="zh">
-                <h2>研究方向</h2>
-                <ul>
-                    <li>智能机器人</li>
-                    <li>微装配机器人</li>
-                    <li>机器人精密自主作业</li>
-                    <li>具身智能</li>
-                    <li>机器人三维视觉</li>
-                </ul>
-            </div>
-            <div class="en">
-                <h2>Research Interests</h2>
-                <ul>
-                    <li>Intelligent Robotics</li>
-                    <li>Micro-assembly Robot</li>
-                    <li>Robotic Autonomous Operation</li>
-                    <li>Embodied Intelligence</li>
-                    <li>Robot 3D Vision</li>
-                </ul>
+            <div class="zh"><h2>教育与工作经历</h2></div>
+            <div class="en"><h2>Education &amp; Career</h2></div>
+            <div class="timeline">
+                <div class="tl-item">
+                    <div class="tl-date">2026.03 — <span class="zh">至今</span><span class="en">Present</span></div>
+                    <div class="tl-body">
+                        <span class="tl-org zh">中国科学院自动化研究所</span><span class="tl-org en">Institute of Automation, CAS</span>
+                        <span class="zh"> · 副研究员</span><span class="en"> · Associate Professor</span>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-date">2023.07 — 2026.02</div>
+                    <div class="tl-body">
+                        <span class="tl-org zh">中国科学院自动化研究所</span><span class="tl-org en">Institute of Automation, CAS</span>
+                        <span class="zh"> · 博士后 / 助理研究员</span><span class="en"> · Postdoctoral Fellow / Assistant Professor</span>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-date">2019.09 — 2023.07</div>
+                    <div class="tl-body">
+                        <span class="tl-org zh">中国科学院大学</span><span class="tl-org en">University of Chinese Academy of Sciences</span>
+                        <span class="zh"> · 计算机应用技术 · 工学博士</span><span class="en"> · Ph.D. in Computer Applied Technology</span>
+                    </div>
+                </div>
             </div>
         </div>
 
-        <!-- 招生信息 -->
         <div class="card">
+            <div class="zh"><h2>研究方向</h2></div>
+            <div class="en"><h2>Research Interests</h2></div>
+            <div class="chip-row">
+                <span class="chip zh">智能机器人 / 具身智能</span>
+                <span class="chip en">Intelligent Robotics / Embodied Intelligence</span>
+                <span class="chip zh">机器人三维视觉与智能感知</span>
+                <span class="chip en">Robot 3D Vision &amp; Perception</span>
+                <span class="chip zh">微装配机器人 / 精密自主作业</span>
+                <span class="chip en">Micro-assembly / Precision Autonomous Operation</span>
+                <span class="chip zh">多模态大模型驱动机器人操作</span>
+                <span class="chip en">LLM-driven Robotic Manipulation</span>
+            </div>
+        </div>
+
+        <div class="card recruit-card">
             <div class="zh">
                 <h2>招生信息</h2>
-                <p>常年招聘实习生1-2人，研究内容为机器人精密自主作业、具身智能。欢迎自动化、计算机、机电一体化等相关专业的学生加入课题组。</p>
-                <p>学生应具有良好的数理基础、编程能力和沟通表达能力。实验室将提供良好的科研平台和待遇，本科生可优先保研。</p>
-                <p>如感兴趣请与我联系，接收简历邮箱：yunkai.ma@ia.ac.cn</p>
+                <p>课题组常年招聘实习生（本科生可优先保研），研究方向为机器人精密自主作业与具身智能。欢迎自动化、计算机、机电一体化等相关专业的同学加入！</p>
             </div>
             <div class="en">
-                <h2>Recruitment</h2>
-                <p>We are recruiting 1-2 interns all year round, focusing on robotic autonomous operation research. Students majoring in automation, computer science, mechatronics engineering and related fields are welcome to join our group.</p>
-                <p>Students should have a solid foundation in mathematics, good programming skills, and communication skills. The laboratory will provide an excellent research platform and benefits. Undergraduate students will have priority for postgraduate recommendation.</p>
-                <p>If you are interested, please get in touch with me. Resume email: yunkai.ma@ia.ac.cn</p>
+                <h2>Join Us</h2>
+                <p>We recruit interns year-round (priority for postgraduate recommendation for undergraduates) in robotic precision autonomous operation and embodied intelligence. Students in automation, computer science, mechatronics, and related majors are welcome!</p>
+            </div>
+            <div class="cta-row">
+                <a href="#admissions" class="mail-btn" data-nav="admissions">
+                    <span class="zh">查看招生详情 →</span><span class="en">See Details →</span>
+                </a>
             </div>
         </div>
-        
-        <!-- 教育工作经历 -->
-        <div class="card">
-            <div class="zh">
-                <h2>教育与工作经历</h2>
-                <ul>
-                    <li>2026.03~至今 中科院自动化研究所 副研究员</li>
-                    <li>2023.07~2026.02 中科院自动化研究所 博士后/助理研究员</li>
-                    <li>2019.09~2023.07 中国科学院大学 计算机应用技术 工学博士</li>
-                </ul>
-            </div>
-            <div class="en">
-                <h2>Education & Career</h2>
-                <ul>
-                    <li>2026.03~Present: Associate Professor, Institute of Automation, CAS</li>
-                    <li>2023.07~2026.02: Postdoctoral Fellow/Assistant Professor, Institute of Automation, CAS</li>
-                    <li>2019.09~2023.07: Ph.D. in Computer Applied Technology, University of Chinese Academy of Sciences</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- 科研项目 -->
-        <div class="card">
-            <div class="zh">
-                <h2>承担科研项目</h2>
-                <ol>
-                    <li>国家重点研发计划子课题，自主移动机器人集群大规模实时调度，2023.12-2026.12，主持</li>
-                    <li>国家自然科学基金青年项目，多模态大模型驱动的人形焊接机器人自主编程与智能控制，2026.01-2028.12，主持</li>
-                    <li>四川省重点研发计划课题，微装配机器人多模态精密感知与智能决策，2024.10-2027.10，主持</li>
-                    <li>中国博士后科学基金面上项目，基于大模型交互的人形机器人自主焊接方法，2025.01-2026.12，主持</li>
-                    <li>国家自然科学联合基金重点项目，基于多机器人协调的大型舱段轴孔精密装配控制方法，2019-01-2022-12，参与</li>
-                    <li>国家重点研发计划课题，反射面激光靶标维护机器人，2019.12-2023.8，参与</li>
-                </ol>
-            </div>
-            <div class="en">
-                <h2>Research Projects</h2>
-                <ol>
-                    <li>Sub-project of National Key R&D Program: Large-scale Real-time Scheduling for Mobile Robot Swarms, 2023.12-2026.12, PI</li>
-                    <li>NSFC Young Fund: Autonomous Programming & Intelligent Control of Humanoid Welding Robots with Multimodal LLM, 2026.01-2028.12, PI</li>
-                    <li>Sichuan Provincial Key R&D Program: Multimodal Precision Perception for Micro-assembly Robots, 2024.10-2027.10, PI</li>
-                    <li>China Postdoctoral Science Foundation: LLM-based Autonomous Welding for Humanoid Robots, 2025.01-2026.12, PI</li>
-                    <li> Key project of National Natural Science Foundation, precision assembly control method of large cabin shaft hole based on multi-robot coordination, 2019-01-2022-12, participated in </li>
-                    <li> National Key R&D Program, Laser Target Maintenance Robot for Reflecting Surface, 2019-12-2023.08, participated in </li>
-                </ol>
-            </div>
-        </div>
-
-        <!-- 代表性论文 -->
-        <div class="card">
-            <div class="zh">
-                <h2>代表性论文</h2>
-               <div class="paper-item"><span class="paper-title">1. 焊缝特征点提取方法，An efficient and robust complex weld seam feature point extraction method for seam tracking and posture adjustment, IEEE Transactions on Industrial Informatics, 2023 (SCI Q1 Top)</span><a href="https://www.researchgate.net/publication/367970895" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">2. 焊接路径自动生成框架，From Model to Reality: A Framework for Automatic Generation of Welding Paths, IEEE Transactions on Industrial Electronics, 2024 (SCI Q1 Top)</span><a href="https://www.researchgate.net/publication/381033079" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">3. 机器人弧焊视觉综述，Vision-Based Autonomous Robotic Arc Welding: State-of-the-Art Review and Perspectives, IEEE Transactions on Automation Science and Engineering, 2025 (SCI Q1)</span><a href="https://www.researchgate.net/publication/395900100" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">4. 结构光曲线焊缝跟踪方法，Efficient and Accurate Start Point Guiding and Seam Tracking Method for Curve Weld Based on Structure Light, IEEE Transactions on Instrumentation and Measurement, 2021 (SCI Q1)</span><a href="https://www.researchgate.net/publication/350779434" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">5. 空间环形焊缝跟踪方法，A fast and robust seam tracking method for spatial circular weld based on laser visual sensor, IEEE Transactions on Instrumentation and Measurement, 2021 (SCI Q1)</span><a href="https://www.researchgate.net/publication/354079943" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">6. WeldNet：焊缝识别与导引网络，WeldNet: A deep learning based method for weld seam type identification and initial point guidance, Expert Systems With Applications, 2024 (SCI Q1 Top)</span><a href="https://www.researchgate.net/publication/374210322" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">7. 混合视觉传感器及应用，Development of a Hybrid Vision Sensor and Its Application in Robotic Welding, IEEE CASE 2023 (自动化顶会)</span><a href="https://www.researchgate.net/publication/374282561" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">8. DeepKP：焊缝关键点提取框架， DeepKP: A robust and accurate framework for weld seam keypoint extraction in welding robots, IEEE Transactions on Instrumentation and Measurement, 2024 (SCI Q1)</span><a href="https://www.researchgate.net/publication/379320425" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">9. 机器人位姿伺服标定误差，Maximum Allowable TCF Calibration Error for Robotic Pose Servoing, IEEE Robotics and Automation Letters, 2024 (SCI Q1)</span><a href="https://www.researchgate.net/publication/387413383" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">10. LIRA：多模态大模型推理重建，LIRA: Reasoning Reconstruction via Multimodal Large Language Models , IEEE ICCV 2025 (计算机视觉顶会)</span><a href="https://www.researchgate.net/publication/404405854" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">11. 连续体机器人强化学习轨迹跟踪，Robust Sim2Real Deep Reinforcement Learning for Tracking Control of Continuum Robots, IEEE Transactions on Industrial Electronics, 2026 (SCI Q1 Top)</span><a href="https://www.researchgate.net/publication/405367077" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">12. 单目实时全景3D重建，Eprecon: An efficient framework for real-time panoptic 3d reconstruction from monocular video, 2025 IEEE International Conference on Robotics and Automation (ICRA), 2025 (机器人顶会)</span><a href="https://www.researchgate.net/publication/395208045" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">13. 基于视觉基础模型和旋转目标框提示的实例分割，OBSeg: Accurate and fast instance segmentation framework using segmentation foundation models with oriented bounding box prompts, Machine Intelligence Research, 2026 (机器视觉顶刊)</span><a href="https://arxiv.org/abs/2401.08174" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">14. 极点鲁棒和无传感器标定的连续体机器人系统，A singularity robust and sensorless calibrated two segment continuum robot system for dexterous laryngeal surgery, Robotica, 2025 (SCI)</span><a href="https://www.researchgate.net/publication/397068287" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">15. Mesh-Pro:强化学习3D网格生成，Mesh-Pro: Asynchronous Advantage-guided Ranking Preference Optimization for Artist-style Quadrilateral Mesh Generation, CVPR, 2026（计算机视觉顶会）</span><a href="https://www.researchgate.net/publication/401468265" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-            </div>
-            <div class="en">
-                <h2>Selected Publications</h2>
-                <div class="paper-item"><span class="paper-title">1. An efficient and robust complex weld seam feature point extraction method for seam tracking and posture adjustment, IEEE TII, 2023</span><a href="https://www.researchgate.net/publication/367970895" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">2. From Model to Reality: A Framework for Automatic Generation of Welding Paths, IEEE TIE</span><a href="https://www.researchgate.net/publication/381033079" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">3. Vision-Based Autonomous Robotic Arc Welding: State-of-the-Art Review and Perspectives, IEEE TASE, 2025</span><a href="https://www.researchgate.net/publication/395900100" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">4. Efficient and Accurate Start Point Guiding and Seam Tracking Method for Curve Weld Based on Structure Light, IEEE TIM, 2021</span><a href="https://www.researchgate.net/publication/350779434" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">5. A fast and robust seam tracking method for spatial circular weld based on laser visual sensor, IEEE TIM, 2021</span><a href="https://www.researchgate.net/publication/354079943" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">6. WeldNet: A deep learning-based method for weld seam type identification and initial point guidance, ESWA, 2024</span><a href="https://www.researchgate.net/publication/374210322" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">7. Development of a Hybrid Vision Sensor and Its Application in Robotic Welding, IEEE CASE 2023</span><a href="https://www.researchgate.net/publication/374282561" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">8. DeepKP: A robust and accurate framework for weld seam keypoint extraction in welding robots, IEEE TIM, 2024</span><a href="https://www.researchgate.net/publication/379320425" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">9. Maximum Allowable TCF Calibration Error for Robotic Pose Servoing, IEEE RAL, 2024</span><a href="https://www.researchgate.net/publication/387413383" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">10. LIRA: Reasoning Reconstruction via Multimodal Large Language Models, ICCV 2025</span><a href="https://www.researchgate.net/publication/404405854" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">11. Robust Sim2Real Deep Reinforcement Learning for Tracking Control of Continuum Robots, IEEE TIE, 2026</span><a href="https://www.researchgate.net/publication/405367077" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">12. Eprecon: An efficient framework for real-time panoptic 3d reconstruction from monocular video, 2025 IEEE International Conference on Robotics and Automation (ICRA), 2025</span><a href="https://www.researchgate.net/publication/395208045" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">13. OBSeg: Accurate and fast instance segmentation framework using segmentation foundation models with oriented bounding box prompts, Machine Intelligence Research, 2026 </span><a href="https://arxiv.org/abs/2401.08174" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">14. A singularity robust and sensorless calibrated two segment continuum robot system for dexterous laryngeal surgery, Robotica, 2025 (SCI)</span><a href="https://www.researchgate.net/publication/397068287" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">15. Mesh-Pro: Asynchronous Advantage-guided Ranking Preference Optimization for Artist-style Quadrilateral Mesh Generation, CVPR, 2026</span><a href="https://www.researchgate.net/publication/401468265" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-            </div>
-        </div>
-
-        <!-- 发明专利 -->
-        <div class="card">
-            <div class="zh">
-                <h2>发明专利</h2>
-                <div class="patent-item">1. 人形机器人的焊接程序生成方法及相关设备，ZL202510849544.3</div>
-                <div class="patent-item">2. 隐式问题推理模型的训练方法和隐式问题推理方法，ZL202510915797.6</div>
-                <div class="patent-item">3. 人形机器人焊接位姿调整方法及系统，ZL202510806676.8</div>
-                <div class="patent-item">4. 焊缝特征点提取方法、装置、电子设备与存储介质，ZL202110858508.5</div>
-                <div class="patent-item">5. 人形机器人焊接方法、装置及人形机器人，ZL202510849537.3</div>
-            </div>
-            <div class="en">
-                <h2>Patents</h2>
-                <div class="patent-item">1. Method and related equipment for generating welding programs for humanoid robots, ZL202510849544.3</div>
-                <div class="patent-item">2. Training method and implicit problem reasoning method for implicit problem reasoning models, ZL202510915797.6</div>
-                <div class="patent-item">3. Method and system for adjusting welding pose of humanoid robots, ZL202510806676.8</div>
-                <div class="patent-item">4. Method, device, electronic equipment, and storage medium for extracting weld feature points, ZL202110858508.5</div>
-                <div class="patent-item">5. Welding method, device, and humanoid robot for humanoid robots, ZL202510849537.3</div>
-            </div>
-        </div>
-
-        <!-- 软件著作权 新增模块 -->
-        <div class="card">
-            <div class="zh">
-                <h2>软件著作权</h2>
-                <div class="software-item">1. 机器人复杂空间曲线作业路径自动生成软件V1.0，登记号：2025SR0373716</div>
-                <div class="software-item">2. 工件类型识别与作业起始点自动导引软件V1.0，登记号：2025SR0373694</div>
-                <div class="software-item">3. 精密微器件装配机器人控制系统分布式通信软件V1.0，登记号：2025SR0672885</div>
-                <div class="software-item">4. 人形机器人多自由度协同运动控制软件V1.0，登记号：2025SR0672832</div>
-                <div class="software-item">5. 激光焊缝跟踪系统软件 V1.0，登记号：2021SR1523149</div>
-            </div>
-            <div class="en">
-                <h2>Software Copyrights</h2>
-                <div class="software-item">1. Automatic Path Generation Software for Complex Spatial Curve Operation of Robots V1.0, No.: 2025SR0373716</div>
-                <div class="software-item">2. Workpiece Type Recognition and Automatic Operation Starting Point Guidance Software V1.0, No.: 2025SR0373694</div>
-                <div class="software-item">3. Distributed Communication Software for Precision Micro-device Assembly Robot Control System V1.0, No.: 2025SR0672885</div>
-                <div class="software-item">4. Multi-Degree-of-Freedom Cooperative Motion Control Software for Humanoid Robots V1.0, No.: 2025SR0672832</div>
-                <div class="software-item">5. Laser Weld Seam Tracking System Software V1.0, No.: 2021SR1523149</div>
-            </div>
-        </div>
-
-        <!-- 社会兼职 -->
-        <div class="card">
-            <div class="zh">
-                <h2>社会兼职</h2>
-                <ul>
-                    <li>中国人工智能学会智能机器人专业委员会委员</li>
-                    <li>中国控制与指挥学会无人系统专委会委员</li>
-                    <li>IEEE TMECH、TII、TIM、TIE、RCIM等多个国际期刊及会议审稿人</li>
-                </ul>
-            </div>
-            <div class="en">
-                <h2>Academic Services</h2>
-                <ul>
-                    <li>Member, Intelligent Robotics Committee, CAAI</li>
-                    <li>Member, Unmanned Systems Committee, CCCC</li>
-                    <li>Reviewer for multiple international journals and conferences, including IEEE TMECH, TII, TIM, TIE, and RCIM</li>
-                </ul>
-            </div>
-        </div>  
     </div>
 
-    <!-- ================= 页面2: 科学研究（研究方向 + 开授课程） ================= -->
+    <!-- ================= Page 2: Research ================= -->
     <div id="page-research" class="page">
         <div class="card">
-            <div class="zh">
-                <h2>🔬 研究方向</h2>
-                <ul>
-                    <li>智能机器人/具身智能：人机共融与安全交互</li>
-                    <li>机器人三维视觉与智能感知：开放环境多模态感认知</li>
-                    <li>微装配机器人/机器人精密自主作业：复杂任务自主决策</li>
-                    <li>多模态大模型驱动的机器人自主操作：灵巧高精度操作控制</li>
-                </ul>
-                <h2 style="margin-top: 28px;">📖 学术报告</h2>
-                <ul>
-                    <li>《混合视觉传感器的研制及其在机器人焊接中的应用》，IEEE CASE，2023</li>
-                    <li>《用于从侧面拧紧和拧下螺栓的机器人末端执行器》，IEEE ICRA，2023</li>
-                    <li>《EPRecon：一种从单目视频实时全景三维重建的有效框架》，IEEE ICRA，2025</li>
-                    <li>《LIRA：通过多模态大型语言模型进行推理重建》，IEEE ICCV，2025</li>
-                    <li>《AI赋能的机器人自主微装配》，第二届聚变能源技术研讨会，大会报告，2026</li>
-                    <li>《融合多模态视觉的机器人三维感知与精密自主作业》，第二届信息处理与智能感知高峰论坛, 2025</li>
-                    <li>《大模型技术在机器人的应用及思考》，中关村“火花”活动DeepSeek平权后的大模型应用，2025</li>
-                </ul>
+            <div class="zh"><h2>研究方向</h2></div>
+            <div class="en"><h2>Research Interests</h2></div>
+            <div class="interest-grid">
+                <div class="interest">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="7" width="14" height="12" rx="3"/><circle cx="9.5" cy="13" r="1.2"/><circle cx="14.5" cy="13" r="1.2"/><path d="M12 7V4M8 4h8"/></svg>
+                    <b class="zh">智能机器人 / 具身智能</b><b class="en">Intelligent Robotics / Embodied Intelligence</b>
+                    <span class="zh">人机共融与安全交互</span>
+                    <span class="en">Human-robot integration and safe physical interaction</span>
+                </div>
+                <div class="interest">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                    <b class="zh">机器人三维视觉与智能感知</b><b class="en">Robot 3D Vision &amp; Intelligent Perception</b>
+                    <span class="zh">开放环境下的多模态感认知</span>
+                    <span class="en">Multimodal perception and cognition in open environments</span>
+                </div>
+                <div class="interest">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+                    <b class="zh">微装配机器人 / 精密自主作业</b><b class="en">Micro-assembly / Precision Autonomous Operation</b>
+                    <span class="zh">复杂任务自主决策</span>
+                    <span class="en">Autonomous decision-making for complex tasks</span>
+                </div>
+                <div class="interest">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a4 4 0 0 1 4 4c0 1.1-.5 2.1-1.2 2.8L16 10h3a2 2 0 0 1 2 2v3l-1.2-1.2A4 4 0 0 1 16 22c-1.1 0-2.1-.5-2.8-1.2L12 22h-1l-1.2-1.2A4 4 0 0 1 7 22a4 4 0 0 1-2.8-6.8L3 15v-3a2 2 0 0 1 2-2h3l1.2-1.2A4 4 0 0 1 12 2Z"/><circle cx="12" cy="12" r="2"/></svg>
+                    <b class="zh">多模态大模型驱动的机器人自主操作</b><b class="en">Multimodal-LLM-driven Autonomous Manipulation</b>
+                    <span class="zh">灵巧高精度操作控制</span>
+                    <span class="en">Dexterous, high-precision manipulation control</span>
+                </div>
             </div>
-            <div class="en">
-                <h2>🔬 Research Interests</h2>
-                <ul>
-                    <li>Intelligent Robotics / Embodied Intelligence</li>
-                    <li>Micro-assembly & Autonomous Robotic Operation</li>
-                    <li>Robot 3D Vision & Perception</li>
-                    <li>Multimodal LLM-driven Robotic Manipulation</li>
-                </ul>
-                <h2 style="margin-top: 28px;">📖 Academic Report</h2>
-                <ul>
-                    <Li> Autonomous Micro-assembly of AI-enabled Robots, 2nd Symposium on Fusion Energy Technology </li>
-                    <li> 3D Perception and Autonomous Operation of Robots with Multimodal Vision, the 2nd Summit Forum on Information Processing and Intelligent Perception </li>
-                    <li> application and thinking of large model technology in robots, Zhongguancun "spark" activity-application of large model after -DeepSeek equal rights </li>
-                    <!--
-                    <li>Autonomous Robotic Operation and Control (Graduate), UCAS</li>
-                    <li>Micro-assembly Robotics Technology (Summer School, CASIA)</li>
-                    <li>Robot 3D Vision and Practice (Undergraduate/Graduate)</li>
-                    <li>Introduction to Embodied Intelligence (Co-lecturer, Spring 2026)</li>
-                    -->
-                </ul>
-            </div>
+        </div>
+
+        <div class="card">
+            <div class="zh"><h2>学术报告</h2></div>
+            <div class="en"><h2>Invited &amp; Conference Talks</h2></div>
+            <ul class="nice-list">
+                <li>
+                    <span class="zh">《混合视觉传感器的研制及其在机器人焊接中的应用》，IEEE CASE，2023</span>
+                    <span class="en">Development of a Hybrid Vision Sensor and Its Application in Robotic Welding, IEEE CASE, 2023</span>
+                </li>
+                <li>
+                    <span class="zh">《用于从侧面拧紧和拧下螺栓的机器人末端执行器》，IEEE ICRA，2023</span>
+                    <span class="en">A Robotic End-Effector for Side Tightening and Loosening of Bolts, IEEE ICRA, 2023</span>
+                </li>
+                <li>
+                    <span class="zh">《EPRecon：面向单目视频的实时全景三维重建框架》，IEEE ICRA，2025</span>
+                    <span class="en">EPRecon: An Efficient Framework for Real-Time Panoptic 3D Reconstruction from Monocular Video, IEEE ICRA, 2025</span>
+                </li>
+                <li>
+                    <span class="zh">《LIRA：基于多模态大语言模型的推理重建》，IEEE ICCV，2025</span>
+                    <span class="en">LIRA: Reasoning Reconstruction via Multimodal Large Language Models, IEEE ICCV, 2025</span>
+                </li>
+                <li>
+                    <span class="zh">《AI 赋能的机器人自主微装配》，第二届聚变能源技术研讨会（大会报告），2026</span>
+                    <span class="en">AI-Empowered Autonomous Robotic Micro-Assembly, 2nd Symposium on Fusion Energy Technology (Keynote), 2026</span>
+                </li>
+                <li>
+                    <span class="zh">《融合多模态视觉的机器人三维感知与精密自主作业》，第二届信息处理与智能感知高峰论坛，2025</span>
+                    <span class="en">3D Perception and Precision Autonomous Operation of Robots with Multimodal Vision, 2nd Summit Forum on Information Processing and Intelligent Perception, 2025</span>
+                </li>
+                <li>
+                    <span class="zh">《大模型技术在机器人中的应用及思考》，中关村“火花”活动 · DeepSeek 平权后的大模型应用，2025</span>
+                    <span class="en">Large Model Technology for Robotics: Applications and Reflections, Zhongguancun "Spark" Forum on Post-DeepSeek LLM Applications, 2025</span>
+                </li>
+            </ul>
         </div>
     </div>
 
-    <!-- ================= 页面3: 科研项目 ================= -->
+    <!-- ================= Page 3: Projects ================= -->
     <div id="page-projects" class="page">
         <div class="card">
-            <div class="zh">
-                <h2>🚀 承担科研项目</h2>
-                <ol style="margin-left: 20px;">
-                    <li>国家重点研发计划子课题，自主移动机器人集群大规模实时调度，2023.12-2026.12，主持</li>
-                    <li>国家自然科学基金青年项目，多模态大模型驱动的人形焊接机器人自主编程与智能控制，2026.01-2028.12，主持</li>
-                    <li>四川省重点研发计划课题，微装配机器人多模态精密感知与智能决策，2024.10-2027.10，主持</li>
-                    <li>中国博士后科学基金面上项目，基于大模型交互的人形机器人自主焊接方法，2025.01-2026.12，主持</li>
-                    <li>国家自然科学联合基金重点项目，基于多机器人协调的大型舱段轴孔精密装配控制方法，2019-01-2022-12，参与</li>
-                    <li>国家重点研发计划课题，反射面激光靶标维护机器人，2019.12-2023.8，参与</li>
-                </ol>
-                <div style="margin: 24px 0; display: flex; flex-direction: column; gap: 30px; align-items: center;">
-                <!-- 图1 -->
-                <div style="text-align: center; width: 100%; max-width: 820px;">
-                    <img src="Target.jpg" 
-                         alt="靶标维护机器人" 
-                         style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
-                    <p style="margin: 10px 0 0 0; font-weight: 600; color: #333; font-size: 16px;">靶标维护机器人</p>
+            <div class="zh"><h2>主持项目</h2></div>
+            <div class="en"><h2>Projects as Principal Investigator</h2></div>
+            <div class="proj-item">
+                <div class="proj-main">
+                    <div class="proj-name zh">自主移动机器人集群大规模实时调度</div>
+                    <div class="proj-name en">Large-Scale Real-Time Scheduling for Autonomous Mobile Robot Swarms</div>
+                    <div class="proj-fund zh">国家重点研发计划子课题</div>
+                    <div class="proj-fund en">Sub-project, National Key R&amp;D Program of China</div>
+                    <div class="proj-meta">2023.12 — 2026.12</div>
                 </div>
-                <!-- 图2 -->
-                <div style="text-align: center; width: 100%; max-width: 820px;">
-                    <img src="Cabin.jpg" 
-                         alt="舱段对接机器人" 
-                         style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
-                    <p style="margin: 10px 0 0 0; font-weight: 600; color: #333; font-size: 16px;">舱段对接机器人</p>
-                </div>
-                </div>
+                <span class="badge-role badge-pi zh">主持</span><span class="badge-role badge-pi en">PI</span>
             </div>
-            <div class="en">
-                <h2>🚀 Research Projects</h2>
-                <ol>
-                    <li>National Key R&D: Real-time Scheduling for Mobile Robot Swarms, 2023-2026, PI</li>
-                    <li>NSFC Young Fund: LLM-based Autonomous Welding for Humanoid Robots, 2026-2028, PI</li>
-                    <li>Sichuan Provincial R&D: Multimodal Perception for Micro-assembly, 2024-2027, PI</li>
-                    <li>China Postdoctoral Science Foundation: LLM-based Humanoid Welding, 2025-2026, PI</li>
-                    <li>Key Project of NSFC Joint Fund: Multi-robot Precision Assembly, 2019-01-2022-12, Participant</li>
-                    <li>National Key R&D: Laser Target Maintenance Robot,2020-01-2023-8, Participant</li>
-                </ol>
-                <div style="margin: 24px 0; display: flex; flex-direction: column; gap: 30px; align-items: center;">
-                <!-- 图1 -->
-                <div style="text-align: center; width: 100%; max-width: 820px;">
-                    <img src="Target.jpg" 
-                         alt="Target Maintenance Robot" 
-                         style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
-                    <p style="margin: 10px 0 0 0; font-weight: 600; color: #333; font-size: 16px;">Target Maintenance Robot</p>
+            <div class="proj-item">
+                <div class="proj-main">
+                    <div class="proj-name zh">多模态大模型驱动的人形焊接机器人自主编程与智能控制</div>
+                    <div class="proj-name en">Autonomous Programming and Intelligent Control of Humanoid Welding Robots Driven by Multimodal Large Models</div>
+                    <div class="proj-fund zh">国家自然科学基金青年项目</div>
+                    <div class="proj-fund en">NSFC Young Scientists Fund</div>
+                    <div class="proj-meta">2026.01 — 2028.12</div>
                 </div>
-                <!-- 图2 -->
-                <div style="text-align: center; width: 100%; max-width: 820px;">
-                    <img src="Cabin.jpg" 
-                         alt="Cabin Docking Robot" 
-                         style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
-                    <p style="margin: 10px 0 0 0; font-weight: 600; color: #333; font-size: 16px;">Cabin Docking Robot</p>
+                <span class="badge-role badge-pi zh">主持</span><span class="badge-role badge-pi en">PI</span>
+            </div>
+            <div class="proj-item">
+                <div class="proj-main">
+                    <div class="proj-name zh">微装配机器人多模态精密感知与智能决策</div>
+                    <div class="proj-name en">Multimodal Precision Perception and Intelligent Decision-Making for Micro-Assembly Robots</div>
+                    <div class="proj-fund zh">四川省重点研发计划课题</div>
+                    <div class="proj-fund en">Sichuan Provincial Key R&amp;D Program</div>
+                    <div class="proj-meta">2024.10 — 2027.10</div>
                 </div>
+                <span class="badge-role badge-pi zh">主持</span><span class="badge-role badge-pi en">PI</span>
+            </div>
+            <div class="proj-item">
+                <div class="proj-main">
+                    <div class="proj-name zh">基于大模型交互的人形机器人自主焊接方法</div>
+                    <div class="proj-name en">LLM-Interaction-Based Autonomous Welding Methods for Humanoid Robots</div>
+                    <div class="proj-fund zh">中国博士后科学基金面上项目</div>
+                    <div class="proj-fund en">China Postdoctoral Science Foundation (General Program)</div>
+                    <div class="proj-meta">2025.01 — 2026.12</div>
                 </div>
+                <span class="badge-role badge-pi zh">主持</span><span class="badge-role badge-pi en">PI</span>
+            </div>
+
+            <div class="zh"><h3>参与项目</h3></div>
+            <div class="en"><h3>Projects as Co-Investigator</h3></div>
+            <div class="proj-item">
+                <div class="proj-main">
+                    <div class="proj-name zh">基于多机器人协调的大型舱段轴孔精密装配控制方法</div>
+                    <div class="proj-name en">Multi-Robot Coordinated Precision Assembly of Large Cabin Shaft-Hole Structures</div>
+                    <div class="proj-fund zh">国家自然科学联合基金重点项目</div>
+                    <div class="proj-fund en">Key Project of NSFC Joint Fund</div>
+                    <div class="proj-meta">2019.01 — 2022.12</div>
+                </div>
+                <span class="badge-role badge-co zh">参与</span><span class="badge-role badge-co en">Participant</span>
+            </div>
+            <div class="proj-item">
+                <div class="proj-main">
+                    <div class="proj-name zh">反射面激光靶标维护机器人</div>
+                    <div class="proj-name en">Laser Target Maintenance Robot for Radio Telescope Reflective Surfaces</div>
+                    <div class="proj-fund zh">国家重点研发计划课题</div>
+                    <div class="proj-fund en">National Key R&amp;D Program of China</div>
+                    <div class="proj-meta">2019.12 — 2023.08</div>
+                </div>
+                <span class="badge-role badge-co zh">参与</span><span class="badge-role badge-co en">Participant</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="zh"><h2>研究平台</h2></div>
+            <div class="en"><h2>Research Platforms</h2></div>
+            <div class="figure-block">
+                <figure class="figure">
+                    <img src="Target.jpg" alt="靶标维护机器人 Target Maintenance Robot" loading="lazy">
+                    <figcaption><span class="zh">靶标维护机器人（国家重点研发计划课题）</span><span class="en">Target Maintenance Robot (National Key R&amp;D Program)</span></figcaption>
+                </figure>
+                <figure class="figure">
+                    <img src="Cabin.jpg" alt="舱段对接机器人 Cabin Docking Robot" loading="lazy">
+                    <figcaption><span class="zh">舱段对接机器人（国家自然科学联合基金重点项目）</span><span class="en">Cabin Docking Robot (NSFC Joint Fund Key Project)</span></figcaption>
+                </figure>
             </div>
         </div>
     </div>
 
-    <!-- ================= 页面4: 论文专著（代表性论文） ================= -->
+    <!-- ================= Page 4: Publications ================= -->
     <div id="page-publications" class="page">
         <div class="card">
-            <div class="zh">
-                <h2>📄 代表性论文</h2>
-                <div class="paper-item"><span class="paper-title">1. 焊缝特征点提取方法，An efficient and robust complex weld seam feature point extraction method for seam tracking and posture adjustment, IEEE Transactions on Industrial Informatics, 2023 (SCI Q1 Top)</span><a href="https://www.researchgate.net/publication/367970895" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">2. 焊接路径自动生成框架，From Model to Reality: A Framework for Automatic Generation of Welding Paths, IEEE Transactions on Industrial Electronics, 2024 (SCI Q1 Top)</span><a href="https://www.researchgate.net/publication/381033079" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">3. 机器人弧焊视觉综述，Vision-Based Autonomous Robotic Arc Welding: State-of-the-Art Review and Perspectives, IEEE Transactions on Automation Science and Engineering, 2025 (SCI Q1)</span><a href="https://www.researchgate.net/publication/395900100" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">4. 结构光曲线焊缝跟踪方法，Efficient and Accurate Start Point Guiding and Seam Tracking Method for Curve Weld Based on Structure Light, IEEE Transactions on Instrumentation and Measurement, 2021 (SCI Q1)</span><a href="https://www.researchgate.net/publication/350779434" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">5. 空间环形焊缝跟踪方法，A fast and robust seam tracking method for spatial circular weld based on laser visual sensor, IEEE Transactions on Instrumentation and Measurement, 2021 (SCI Q1)</span><a href="https://www.researchgate.net/publication/354079943" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">6. WeldNet：焊缝识别与导引网络，WeldNet: A deep learning based method for weld seam type identification and initial point guidance, Expert Systems With Applications, 2024 (SCI Q1 Top)</span><a href="https://www.researchgate.net/publication/374210322" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">7. 混合视觉传感器及应用，Development of a Hybrid Vision Sensor and Its Application in Robotic Welding, IEEE CASE 2023 (自动化顶会)</span><a href="https://www.researchgate.net/publication/374282561" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">8. DeepKP：焊缝关键点提取框架， DeepKP: A robust and accurate framework for weld seam keypoint extraction in welding robots, IEEE Transactions on Instrumentation and Measurement, 2024 (SCI Q1)</span><a href="https://www.researchgate.net/publication/379320425" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">9. 机器人位姿伺服标定误差，Maximum Allowable TCF Calibration Error for Robotic Pose Servoing, IEEE Robotics and Automation Letters, 2024 (SCI Q1)</span><a href="https://www.researchgate.net/publication/387413383" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">10. LIRA：多模态大模型推理重建，LIRA: Reasoning Reconstruction via Multimodal Large Language Models , IEEE ICCV 2025 (计算机视觉顶会)</span><a href="https://www.researchgate.net/publication/404405854" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">11. 连续体机器人强化学习轨迹跟踪，Robust Sim2Real Deep Reinforcement Learning for Tracking Control of Continuum Robots, IEEE Transactions on Industrial Electronics, 2026 (SCI Q1 Top)</span><a href="https://www.researchgate.net/publication/405367077" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">12. 单目实时全景3D重建，Eprecon: An efficient framework for real-time panoptic 3d reconstruction from monocular video, 2025 IEEE International Conference on Robotics and Automation (ICRA), 2025 (机器人顶会)</span><a href="https://www.researchgate.net/publication/395208045" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">13. 基于视觉基础模型和旋转目标框提示的实例分割，OBSeg: Accurate and fast instance segmentation framework using segmentation foundation models with oriented bounding box prompts, Machine Intelligence Research, 2026 (机器视觉顶刊)</span><a href="https://arxiv.org/abs/2401.08174" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">14. 极点鲁棒和无传感器标定的连续体机器人系统，A singularity robust and sensorless calibrated two segment continuum robot system for dexterous laryngeal surgery, Robotica, 2025 (SCI)</span><a href="https://www.researchgate.net/publication/397068287" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-                <div class="paper-item"><span class="paper-title">15. Mesh-Pro:强化学习3D网格生成，Mesh-Pro: Asynchronous Advantage-guided Ranking Preference Optimization for Artist-style Quadrilateral Mesh Generation, CVPR, 2026（计算机视觉顶会）</span><a href="https://www.researchgate.net/publication/401468265" target="_blank" class="link-btn paper-btn">下载论文</a></div>
-            </div>
-            <div class="en">
-                <h2>📄 Selected Publications</h2>
-                <div class="paper-item"><span class="paper-title">1. An efficient and robust complex weld seam feature point extraction method for seam tracking and posture adjustment, IEEE TII, 2023</span><a href="https://www.researchgate.net/publication/367970895" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">2. From Model to Reality: A Framework for Automatic Generation of Welding Paths, IEEE TIE</span><a href="https://www.researchgate.net/publication/381033079" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">3. Vision-Based Autonomous Robotic Arc Welding: State-of-the-Art Review and Perspectives, IEEE TASE, 2025</span><a href="https://www.researchgate.net/publication/395900100" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">4. Efficient and Accurate Start Point Guiding and Seam Tracking Method for Curve Weld Based on Structure Light, IEEE TIM, 2021</span><a href="https://www.researchgate.net/publication/350779434" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">5. A fast and robust seam tracking method for spatial circular weld based on laser visual sensor, IEEE TIM, 2021</span><a href="https://www.researchgate.net/publication/354079943" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">6. WeldNet: A deep learning-based method for weld seam type identification and initial point guidance, ESWA, 2024</span><a href="https://www.researchgate.net/publication/374210322" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">7. Development of a Hybrid Vision Sensor and Its Application in Robotic Welding, IEEE CASE 2023</span><a href="https://www.researchgate.net/publication/374282561" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">8. DeepKP: A robust and accurate framework for weld seam keypoint extraction in welding robots, IEEE TIM, 2024</span><a href="https://www.researchgate.net/publication/379320425" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">9. Maximum Allowable TCF Calibration Error for Robotic Pose Servoing, IEEE RAL, 2024</span><a href="https://www.researchgate.net/publication/387413383" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">10. LIRA: Reasoning Reconstruction via Multimodal Large Language Models, ICCV 2025</span><a href="https://www.researchgate.net/publication/404405854" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">11. Robust Sim2Real Deep Reinforcement Learning for Tracking Control of Continuum Robots, IEEE TIE, 2026</span><a href="https://www.researchgate.net/publication/405367077" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">12. Eprecon: An efficient framework for real-time panoptic 3d reconstruction from monocular video, 2025 IEEE International Conference on Robotics and Automation (ICRA), 2025</span><a href="https://www.researchgate.net/publication/395208045" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">13. OBSeg: Accurate and fast instance segmentation framework using segmentation foundation models with oriented bounding box prompts, Machine Intelligence Research, 2026 </span><a href="https://arxiv.org/abs/2401.08174" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">14. A singularity robust and sensorless calibrated two segment continuum robot system for dexterous laryngeal surgery, Robotica, 2025 (SCI)</span><a href="https://www.researchgate.net/publication/397068287" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
-                <div class="paper-item"><span class="paper-title">15. Mesh-Pro: Asynchronous Advantage-guided Ranking Preference Optimization for Artist-style Quadrilateral Mesh Generation, CVPR, 2026</span><a href="https://www.researchgate.net/publication/401468265" target="_blank" class="link-btn paper-btn">Download PDF</a></div>
+            <div class="zh"><h2>代表性论文</h2></div>
+            <div class="en"><h2>Selected Publications</h2></div>
+            <div id="pub-list-zh" class="zh"></div>
+            <div id="pub-list-en" class="en"></div>
+            <div class="cta-row">
+                <a class="paper-link" style="padding:9px 24px;" href="https://scholar.google.com/citations?user=AOiXnrwAAAAJ&sortby=pubdate" target="_blank" rel="noopener">
+                    <span class="zh">完整论文列表（Google Scholar）</span>
+                    <span class="en">Full list on Google Scholar</span>
+                </a>
             </div>
         </div>
     </div>
 
-    <!-- ================= 页面5: 科技成果（发明专利+软件著作权） ================= -->
+    <!-- ================= Page 5: Tech achievements ================= -->
     <div id="page-tech" class="page">
         <div class="card">
-            <div class="zh">
-                <h2>⚙️ 发明专利</h2>
-                <div class="patent-item">1. 人形机器人的焊接程序生成方法及相关设备，ZL202510849544.3</div>
-                <div class="patent-item">2. 隐式问题推理模型的训练方法和隐式问题推理方法，ZL202510915797.6</div>
-                <div class="patent-item">3. 人形机器人焊接位姿调整方法及系统，ZL202510806676.8</div>
-                <div class="patent-item">4. 焊缝特征点提取方法、装置、电子设备与存储介质，ZL202110858508.5</div>
-                <div class="patent-item">5. 人形机器人焊接方法、装置及人形机器人，ZL202510849537.3</div>
-                <h2 style="margin-top: 28px;">💾 软件著作权</h2>
-                <div class="software-item">1. 机器人复杂空间曲线作业路径自动生成软件V1.0，登记号：2025SR0373716</div>
-                <div class="software-item">2. 工件类型识别与作业起始点自动导引软件V1.0，登记号：2025SR0373694</div>
-                <div class="software-item">3. 精密微器件装配机器人控制系统分布式通信软件V1.0，登记号：2025SR0672885</div>
-                <div class="software-item">4. 人形机器人多自由度协同运动控制软件V1.0，登记号：2025SR0672832</div>
-                <div class="software-item">5. 激光焊缝跟踪系统软件 V1.0，登记号：2021SR1523149</div>
-                <h2 style="margin-top: 28px;">📑 国家标准</h2>
-                <div class="standard-item">1. 工业机器人控制器开放式通信接口规范，标准号：GB/T 32197-2025</div>
-            </div>
-            <div class="en">
-                <h2>⚙️ Patents</h2>
-                <div class="patent-item">1. Welding program generation for humanoid robots, ZL202510849544.3</div>
-                <div class="patent-item">2. Implicit reasoning model training method, ZL202510915797.6</div>
-                <div class="patent-item">3. Welding pose adjustment for humanoid robots, ZL202510806676.8</div>
-                <div class="patent-item">4. Weld feature point extraction method, ZL202110858508.5</div>
-                <div class="patent-item">5. Humanoid robot welding method and device, ZL202510849537.3</div>
-                <h2 style="margin-top: 28px;">💾 Software Copyrights</h2>
-                <div class="software-item">1. Automatic path generation for complex curves, 2025SR0373716</div>
-                <div class="software-item">2. Workpiece recognition & guiding software, 2025SR0373694</div>
-                <div class="software-item">3. Distributed communication for micro-assembly, 2025SR0672885</div>
-                <div class="software-item">4. Multi-DOF cooperative control for humanoid, 2025SR0672832</div>
-                <div class="software-item">5. Laser weld seam tracking system, 2021SR1523149</div>
-                <h2 style="margin-top: 28px;">📑 National Standard</h2>
-                <div class="standard-item">1. Specification for open communication interface of industrial robot controller, GB/T 32197-2025</div>
-            </div>
+            <div class="zh"><h2>授权发明专利（部分）</h2></div>
+            <div class="en"><h2>Granted Invention Patents (Selected)</h2></div>
+            <div class="patent-item"><span>1. <span class="zh">人形机器人的焊接程序生成方法及相关设备</span><span class="en">Welding program generation method and related equipment for humanoid robots</span></span><span class="pat-no">ZL202510849544.3</span></div>
+            <div class="patent-item"><span>2. <span class="zh">隐式问题推理模型的训练方法和隐式问题推理方法</span><span class="en">Training method for implicit-question reasoning models and implicit-question reasoning method</span></span><span class="pat-no">ZL202510915797.6</span></div>
+            <div class="patent-item"><span>3. <span class="zh">人形机器人焊接位姿调整方法及系统</span><span class="en">Welding pose adjustment method and system for humanoid robots</span></span><span class="pat-no">ZL202510806676.8</span></div>
+            <div class="patent-item"><span>4. <span class="zh">焊缝特征点提取方法、装置、电子设备与存储介质</span><span class="en">Weld seam feature point extraction method, apparatus, electronic device and storage medium</span></span><span class="pat-no">ZL202110858508.5</span></div>
+            <div class="patent-item"><span>5. <span class="zh">人形机器人焊接方法、装置及人形机器人</span><span class="en">Humanoid robot welding method, apparatus and humanoid robot</span></span><span class="pat-no">ZL202510849537.3</span></div>
+        </div>
+
+        <div class="card">
+            <div class="zh"><h2>软件著作权（部分）</h2></div>
+            <div class="en"><h2>Software Copyrights (Selected)</h2></div>
+            <div class="patent-item"><span>1. <span class="zh">机器人复杂空间曲线作业路径自动生成软件 V1.0</span><span class="en">Automatic Path Generation Software for Complex Spatial Curve Operations of Robots V1.0</span></span><span class="pat-no">2025SR0373716</span></div>
+            <div class="patent-item"><span>2. <span class="zh">工件类型识别与作业起始点自动导引软件 V1.0</span><span class="en">Workpiece Type Recognition and Operation Start-Point Guidance Software V1.0</span></span><span class="pat-no">2025SR0373694</span></div>
+            <div class="patent-item"><span>3. <span class="zh">精密微器件装配机器人控制系统分布式通信软件 V1.0</span><span class="en">Distributed Communication Software for Precision Micro-Device Assembly Robot Control Systems V1.0</span></span><span class="pat-no">2025SR0672885</span></div>
+            <div class="patent-item"><span>4. <span class="zh">人形机器人多自由度协同运动控制软件 V1.0</span><span class="en">Multi-DOF Cooperative Motion Control Software for Humanoid Robots V1.0</span></span><span class="pat-no">2025SR0672832</span></div>
+            <div class="patent-item"><span>5. <span class="zh">激光焊缝跟踪系统软件 V1.0</span><span class="en">Laser Weld Seam Tracking System Software V1.0</span></span><span class="pat-no">2021SR1523149</span></div>
+        </div>
+
+        <div class="card">
+            <div class="zh"><h2>国家标准</h2></div>
+            <div class="en"><h2>National Standard</h2></div>
+            <div class="patent-item"><span>1. <span class="zh">工业机器人控制器开放式通信接口规范</span><span class="en">Specification for open communication interfaces of industrial robot controllers</span></span><span class="pat-no">GB/T 32197-2025</span></div>
+            <div class="zh"><p style="margin-top:14px;color:var(--text-muted);font-size:0.9rem;">注：共申请国家发明专利 20 余件（授权 10 余件），登记软件著作权 10 余件，以上为部分代表成果。</p></div>
+            <div class="en"><p style="margin-top:14px;color:var(--text-muted);font-size:0.9rem;">Note: 20+ national invention patents filed (10+ granted) and 10+ registered software copyrights in total; the above lists selected items.</p></div>
         </div>
     </div>
 
-    <!-- ================= 页面6: 荣誉及奖励 (包含社会兼职) ================= -->
+    <!-- ================= Page 6: Honors & Services ================= -->
     <div id="page-honors" class="page">
         <div class="card">
-            <div class="zh">
-                <h2>🏅 荣誉及奖励</h2>
-                <ul>
-                    <li>国家自然科学基金委系统评议专家</li>
-                    <li>“十五五”国家重点研发计划重点专项评审专家</li>
-                    <li>北京信息产业协会专家</li>
-                    <li>“雄才杯”创新创业大赛决赛评审专家</li>
-                    <li> 雄安垂直大模型应用大赛决赛评审专家</li>
-                    <li>多个国际期刊及会议审稿人</li>
-                </ul>
-                <h2 style="margin-top: 28px;">🤝 社会兼职</h2>
-                <ul>
-                    <li>中国人工智能学会智能机器人专业委员会 委员</li>
-                    <li>中国指挥与控制学会无人系统专业委员会 委员</li>
-                    <li>IEEE TMECH、TII、TIM、TIE、RCIM 等期刊审稿人</li>
-                    <li>ICRA/CVPR/IROS 等国际会议审稿人</li>
-                </ul>
-            </div>
-            <div class="en">
-                <h2>🏅 Honors & Awards</h2>
-                <ul>
-                    <li>Expert Reviewer of the National Natural Science Foundation of China (NSFC) System</li>
-                    <li>Expert in the evaluation of key special projects of the National Key R&D Plan during the Tenth Five-Year Plan</li>
-                    <li>Expert of Beijing Information Industry Association</li>
-                    <li>Expert Judge of the Final Round of the "Xiongcai Cup" Innovation and Entrepreneurship Competition</li>
-                    <li>Final judging expert of Xiong 'an Vertical Model Application Competition </li>
-                    <li>Reviewer for Multiple International Journals and Conferences</li>
-                </ul>
-                <h2 style="margin-top: 28px;">🤝 Academic Services</h2>
-                <ul>
-                    <li>Member of the Intelligent Robotics Professional Committee, Chinese Association for Artificial Intelligence (CAAI)</li>
-                    <li>Member of the Unmanned Systems Professional Committee, Chinese Institute of Command and Control (CICC)</li>
-                    <li>Reviewer for IEEE TMECH, TII, TIM, TIE, RCIM, and other journals</li>
-                    <li>Reviewer for ICRA, CVPR, IROS, and other international conferences</li>
-                </ul>
-            </div>
+            <div class="zh"><h2>评审专家</h2></div>
+            <div class="en"><h2>Expert Reviewer</h2></div>
+            <ul class="nice-list">
+                <li><span class="zh">国家自然科学基金委系统评议专家</span><span class="en">Expert Reviewer, National Natural Science Foundation of China (NSFC)</span></li>
+                <li><span class="zh">“十五五”国家重点研发计划重点专项评审专家</span><span class="en">Review Expert, Key Special Projects of the National Key R&amp;D Program (15th Five-Year Plan)</span></li>
+                <li><span class="zh">北京信息产业协会专家</span><span class="en">Expert, Beijing Information Industry Association</span></li>
+                <li><span class="zh">“雄才杯”创新创业大赛决赛评审专家</span><span class="en">Final-Round Judge, "Xiongcai Cup" Innovation and Entrepreneurship Competition</span></li>
+                <li><span class="zh">雄安垂直大模型应用大赛决赛评审专家</span><span class="en">Final-Round Judge, Xiong'an Vertical Large-Model Application Competition</span></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <div class="zh"><h2>社会兼职</h2></div>
+            <div class="en"><h2>Academic Services</h2></div>
+            <ul class="nice-list">
+                <li><span class="zh">中国人工智能学会 智能机器人专业委员会 委员</span><span class="en">Committee Member, Intelligent Robotics Committee, Chinese Association for Artificial Intelligence (CAAI)</span></li>
+                <li><span class="zh">中国指挥与控制学会 无人系统专业委员会 委员</span><span class="en">Committee Member, Unmanned Systems Committee, Chinese Institute of Command and Control (CICC)</span></li>
+                <li><span class="zh">IEEE TMECH、TII、TIM、TIE、RCIM 等国际期刊审稿人</span><span class="en">Reviewer for IEEE TMECH, TII, TIM, TIE, RCIM, and other international journals</span></li>
+                <li><span class="zh">ICRA、IROS、CVPR 等国际会议审稿人</span><span class="en">Reviewer for ICRA, IROS, CVPR, and other international conferences</span></li>
+            </ul>
         </div>
     </div>
 
-    <!-- ================= 页面7: 招生信息 ================= -->
+    <!-- ================= Page 7: Admissions ================= -->
     <div id="page-admissions" class="page">
         <div class="card">
+            <div class="zh"><h2>实习生招聘</h2></div>
+            <div class="en"><h2>Intern Recruitment</h2></div>
+            <ul class="nice-list">
+                <li>
+                    <span class="zh"><b>招聘人数：</b>常年招聘实习生 1–2 人</span>
+                    <span class="en"><b>Openings:</b> 1–2 interns, recruited year-round</span>
+                </li>
+                <li>
+                    <span class="zh"><b>研究内容：</b>机器人精密自主作业、具身智能</span>
+                    <span class="en"><b>Research:</b> Robotic precision autonomous operation and embodied intelligence</span>
+                </li>
+                <li>
+                    <span class="zh"><b>欢迎专业：</b>自动化、计算机、机电一体化等相关专业</span>
+                    <span class="en"><b>Majors:</b> Automation, computer science, mechatronics, and related fields</span>
+                </li>
+                <li>
+                    <span class="zh"><b>基本要求：</b>良好的数理基础、编程能力与沟通表达能力</span>
+                    <span class="en"><b>Requirements:</b> Solid mathematical foundation, programming skills, and communication ability</span>
+                </li>
+                <li>
+                    <span class="zh"><b>我们提供：</b>良好的科研平台与待遇；<b>表现优秀的本科生可优先保研</b></span>
+                    <span class="en"><b>We offer:</b> An excellent research platform and competitive benefits; <b>outstanding undergraduates receive priority for postgraduate recommendation</b></span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="card recruit-card">
             <div class="zh">
-                <h2>📢 招生信息</h2>
-                <ul>
-                    <li>常年招聘实习生1-2人，研究内容为机器人精密自主作业、具身智能。欢迎自动化、计算机、机电一体化等相关专业的学生加入课题组。</li>
-                    <li>学生应具有良好的数理基础、编程能力和沟通表达能力。实验室将提供良好的科研平台和待遇，本科生可优先保研。</li>
-                    <li>如感兴趣请与我联系，接收简历邮箱：<strong>yunkai.ma@ia.ac.cn</strong></li>
-                </ul>
+                <h2>联系我们</h2>
+                <p style="text-align:center;">如果你对以上方向感兴趣，欢迎将简历发送至：</p>
             </div>
             <div class="en">
-                <h2>📢 Recruitment</h2>
-                <p>We are recruiting 1-2 interns (year-round) for autonomous robotic operation and embodied intelligence. Students majoring in Automation, CS, Mechatronics are welcome.</p>
-                <p>Solid math, coding, and communication skills required. Excellent research platform and benefits provided. Priority for postgraduate recommendation.</p>
-                <p>Please send CV to: <strong>yunkai.ma@ia.ac.cn</strong></p>
+                <h2>Contact Us</h2>
+                <p style="text-align:center;">If you are interested, please send your CV to:</p>
             </div>
+            <div class="cta-row">
+                <a href="mailto:yunkai.ma@ia.ac.cn" class="mail-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+                    yunkai.ma@ia.ac.cn
+                </a>
+            </div>
+            <p style="text-align:center;color:var(--text-muted);font-size:0.88rem;margin-top:16px;">
+                <span class="zh">中国科学院自动化研究所 · 多模态人工智能系统全国重点实验室 · 北京市海淀区中关村东路95号</span>
+                <span class="en">Institute of Automation, CAS · State Key Laboratory of Multimodal Artificial Intelligence Systems · No. 95 Zhongguancun East Road, Beijing</span>
+            </p>
         </div>
     </div>
+    </main>
 
-    <!-- 页脚 + 访问统计 -->
-    <div class="footer">
-        <div class="zh">
-            <p>&copy; 2026 机器人精密自主作业课题组 | 中国科学院自动化研究所 | All Rights Reserved</p>
-        </div>
-        <div class="en">
-            <p>&copy; 2026 Autonomous Robotic Operation Group | Institute of Automation, CAS | All Rights Reserved</p>
-        </div>
-        <div style="margin-top: 12px; font-size: 14px;">
-            <span class="zh">总访问量: <span id="busuanzi_value_site_pv"></span> | 访客数: <span id="busuanzi_value_site_uv"></span></span>
-            <span class="en" style="display:none;">Total Visits: <span id="busuanzi_pv_en"></span> | Visitors: <span id="busuanzi_uv_en"></span></span>
-        </div>
-    </div>
+    <!-- ================= Footer ================= -->
+    <footer class="footer">
+        <p>&copy; 2026 <span class="zh">机器人精密自主作业课题组 · 中国科学院自动化研究所</span><span class="en">Autonomous Robotic Operation Group · Institute of Automation, CAS</span></p>
+        <p style="margin-top:6px;font-size:0.85rem;">
+            <span class="zh">总访问量</span><span class="en">Total Visits</span>: <span id="busuanzi_value_site_pv"></span>
+            &nbsp;|&nbsp;
+            <span class="zh">访客数</span><span class="en">Visitors</span>: <span id="busuanzi_value_site_uv"></span>
+        </p>
+    </footer>
 </div>
+
+<button class="back-top" id="back-top" title="返回顶部" aria-label="back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
 
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 <script>
-    // 多页面切换逻辑
-    const pages = ['profile', 'research', 'projects', 'publications', 'tech', 'honors', 'admissions'];
+    /* ================= Publications data =================
+       后续新增论文只需在此追加一条数据，中英文列表自动同步渲染。 */
+    const PUBLICATIONS = [
+        { year: 2026, note: "连续体机器人 Sim2Real 强化学习跟踪控制",
+          title: "Robust Sim2Real Deep Reinforcement Learning for Tracking Control of Continuum Robots",
+          venue: "IEEE Transactions on Industrial Electronics", badges: [["top","SCI Q1 Top"]], tag: ["zh:连续体机器人","en:Continuum Robots"],
+          link: "https://www.researchgate.net/publication/405367077" },
+        { year: 2026, note: "基于视觉基础模型与旋转框提示的实例分割",
+          title: "OBSeg: Accurate and Fast Instance Segmentation Framework Using Segmentation Foundation Models with Oriented Bounding Box Prompts",
+          venue: "Machine Intelligence Research", badges: [["conf","机器视觉顶刊/Top Journal"]], tag: ["zh:三维视觉","en:3D Vision"],
+          link: "https://arxiv.org/abs/2401.08174" },
+        { year: 2026, note: "面向艺术家风格四边形网格生成",
+          title: "Mesh-Pro: Asynchronous Advantage-Guided Ranking Preference Optimization for Artist-Style Quadrilateral Mesh Generation",
+          venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)", badges: [["conf","CVPR 顶会"]], tag: ["zh:三维视觉","en:3D Vision"],
+          link: "https://www.researchgate.net/publication/401468265" },
+        { year: 2025, note: "视觉自主机器人弧焊综述",
+          title: "Vision-Based Autonomous Robotic Arc Welding: State-of-the-Art Review and Perspectives",
+          venue: "IEEE Transactions on Automation Science and Engineering", badges: [["q1","SCI Q1"]], tag: ["zh:焊接机器人","en:Robotic Welding"],
+          link: "https://www.researchgate.net/publication/395900100" },
+        { year: 2025, note: "LIRA：多模态大模型推理重建",
+          title: "LIRA: Reasoning Reconstruction via Multimodal Large Language Models",
+          venue: "IEEE/CVF International Conference on Computer Vision (ICCV)", badges: [["conf","ICCV 顶会"]], tag: ["zh:具身智能·大模型","en:Embodied AI · LLM"],
+          link: "https://www.researchgate.net/publication/404405854" },
+        { year: 2025, note: "单目视频实时全景三维重建",
+          title: "EPRecon: An Efficient Framework for Real-Time Panoptic 3D Reconstruction from Monocular Video",
+          venue: "IEEE International Conference on Robotics and Automation (ICRA)", badges: [["conf","ICRA 顶会"]], tag: ["zh:三维视觉","en:3D Vision"],
+          link: "https://www.researchgate.net/publication/395208045" },
+        { year: 2025, note: "面向喉部手术的两段式连续体机器人",
+          title: "A Singularity Robust and Sensorless Calibrated Two-Segment Continuum Robot System for Dexterous Laryngeal Surgery",
+          venue: "Robotica", badges: [["sci","SCI"]], tag: ["zh:连续体机器人","en:Continuum Robots"],
+          link: "https://www.researchgate.net/publication/397068287" },
+        { year: 2024, note: "焊接路径自动生成框架",
+          title: "From Model to Reality: A Framework for Automatic Generation of Welding Paths",
+          venue: "IEEE Transactions on Industrial Electronics", badges: [["top","SCI Q1 Top"]], tag: ["zh:焊接机器人","en:Robotic Welding"],
+          link: "https://www.researchgate.net/publication/381033079" },
+        { year: 2024, note: "WeldNet：焊缝类型识别与初始点导引",
+          title: "WeldNet: A Deep Learning-Based Method for Weld Seam Type Identification and Initial Point Guidance",
+          venue: "Expert Systems with Applications", badges: [["top","SCI Q1 Top"]], tag: ["zh:焊接机器人","en:Robotic Welding"],
+          link: "https://www.researchgate.net/publication/374210322" },
+        { year: 2024, note: "DeepKP：焊缝关键点提取框架",
+          title: "DeepKP: A Robust and Accurate Framework for Weld Seam Keypoint Extraction in Welding Robots",
+          venue: "IEEE Transactions on Instrumentation and Measurement", badges: [["q1","SCI Q1"]], tag: ["zh:焊接机器人","en:Robotic Welding"],
+          link: "https://www.researchgate.net/publication/379320425" },
+        { year: 2024, note: "机器人位姿伺服最大允许 TCF 标定误差",
+          title: "Maximum Allowable TCF Calibration Error for Robotic Pose Servoing",
+          venue: "IEEE Robotics and Automation Letters", badges: [["q1","SCI Q1"]], tag: ["zh:机器人学","en:Robotics"],
+          link: "https://www.researchgate.net/publication/387413383" },
+        { year: 2023, note: "面向焊缝跟踪与姿态调整的复杂焊缝特征点提取",
+          title: "An Efficient and Robust Complex Weld Seam Feature Point Extraction Method for Seam Tracking and Posture Adjustment",
+          venue: "IEEE Transactions on Industrial Informatics", badges: [["top","SCI Q1 Top"]], tag: ["zh:焊接机器人","en:Robotic Welding"],
+          link: "https://www.researchgate.net/publication/367970895" },
+        { year: 2023, note: "混合视觉传感器研制及其机器人焊接应用",
+          title: "Development of a Hybrid Vision Sensor and Its Application in Robotic Welding",
+          venue: "IEEE International Conference on Automation Science and Engineering (CASE)", badges: [["conf","CASE 顶会"]], tag: ["zh:焊接机器人","en:Robotic Welding"],
+          link: "https://www.researchgate.net/publication/374282561" },
+        { year: 2021, note: "基于结构光的曲线焊缝起始点导引与跟踪",
+          title: "Efficient and Accurate Start Point Guiding and Seam Tracking Method for Curve Weld Based on Structure Light",
+          venue: "IEEE Transactions on Instrumentation and Measurement", badges: [["q1","SCI Q1"]], tag: ["zh:焊接机器人","en:Robotic Welding"],
+          link: "https://www.researchgate.net/publication/350779434" },
+        { year: 2021, note: "基于激光视觉传感器的空间环形焊缝快速鲁棒跟踪",
+          title: "A Fast and Robust Seam Tracking Method for Spatial Circular Weld Based on Laser Visual Sensor",
+          venue: "IEEE Transactions on Instrumentation and Measurement", badges: [["q1","SCI Q1"]], tag: ["zh:焊接机器人","en:Robotic Welding"],
+          link: "https://www.researchgate.net/publication/354079943" },
+    ];
+
+    function renderPublications() {
+        const groups = {};
+        PUBLICATIONS.forEach(p => { (groups[p.year] = groups[p.year] || []).push(p); });
+        const years = Object.keys(groups).sort((a, b) => b - a);
+
+        const build = (lang) => years.map(y => {
+            const items = groups[y].map(p => {
+                const badges = p.badges.map(([cls, label]) =>
+                    `<span class="badge badge-${cls}">${label}</span>`).join("");
+                const tag = p.tag.filter(t => t.startsWith(lang + ":"))
+                                 .map(t => `<span class="badge badge-tag">${t.split(":")[1]}</span>`).join("");
+                const note = lang === "zh" ? `<div class="paper-note">${p.note}</div>` : "";
+                const btn = lang === "zh" ? "下载 PDF" : "PDF";
+                return `
+                <div class="paper-item">
+                    <div class="paper-main">
+                        ${note}
+                        <div class="paper-title">${p.title}</div>
+                        <div class="paper-venue"><em>${p.venue}</em>, ${p.year}</div>
+                        <div class="paper-badges">${badges}${tag}</div>
+                    </div>
+                    <a href="${p.link}" target="_blank" rel="noopener" class="paper-link">${btn}</a>
+                </div>`;
+            }).join("");
+            return `<h3 class="pub-year">${y}</h3>${items}`;
+        }).join("");
+
+        document.getElementById("pub-list-zh").innerHTML = build("zh");
+        document.getElementById("pub-list-en").innerHTML = build("en");
+    }
+    renderPublications();
+
+    /* ================= Page routing (hash-based) ================= */
+    const PAGES = ["profile", "research", "projects", "publications", "tech", "honors", "admissions"];
     function showPage(pageId) {
-        pages.forEach(pid => {
-            const pageDiv = document.getElementById(`page-${pid}`);
-            if (pageDiv) pageDiv.classList.remove('active-page');
+        if (!PAGES.includes(pageId)) pageId = "profile";
+        PAGES.forEach(pid => {
+            const el = document.getElementById("page-" + pid);
+            if (el) el.classList.remove("active-page");
         });
-        const activePage = document.getElementById(`page-${pageId}`);
-        if (activePage) activePage.classList.add('active-page');
-        // 更新导航按钮active样式
-        document.querySelectorAll('.nav-tab').forEach(btn => {
-            if (btn.getAttribute('data-page') === pageId) {
-                btn.classList.add('active');
-            } else {
-                btn.classList.remove('active');
-            }
+        const active = document.getElementById("page-" + pageId);
+        if (active) active.classList.add("active-page");
+        document.querySelectorAll(".nav-tab").forEach(btn => {
+            btn.classList.toggle("active", btn.getAttribute("data-page") === pageId);
         });
+        window.scrollTo({ top: 0, behavior: "smooth" });
     }
-    // 绑定导航按钮事件
-    document.querySelectorAll('.nav-tab').forEach(btn => {
-        btn.addEventListener('click', function() {
-            const page = this.getAttribute('data-page');
-            if (page) showPage(page);
+    document.querySelectorAll(".nav-tab").forEach(btn => {
+        btn.addEventListener("click", () => { location.hash = btn.getAttribute("data-page"); });
+    });
+    // 招生卡片等带 data-nav 的内链
+    document.querySelectorAll("[data-nav]").forEach(el => {
+        el.addEventListener("click", (e) => {
+            e.preventDefault();
+            location.hash = el.getAttribute("data-nav");
         });
     });
-    // 语言切换同时作用于所有页面内的zh/en元素
-    function switchLang(lang) {
-        const zhElements = document.querySelectorAll('.zh');
-        const enElements = document.querySelectorAll('.en');
-        if (lang === 'zh') {
-            zhElements.forEach(el => el.style.display = 'block');
-            enElements.forEach(el => el.style.display = 'none');
-            document.documentElement.lang = 'zh-CN';
-        } else {
-            zhElements.forEach(el => el.style.display = 'none');
-            enElements.forEach(el => el.style.display = 'block');
-            document.documentElement.lang = 'en';
-        }
+    function routeFromHash() {
+        showPage((location.hash || "#profile").replace("#", ""));
     }
-    // 同步busuanzi计数到英文显示
-    window.addEventListener('load', function() {
-        function syncBusuanzi() {
-            const pv = document.getElementById('busuanzi_value_site_pv');
-            const uv = document.getElementById('busuanzi_value_site_uv');
-            const pvEn = document.getElementById('busuanzi_pv_en');
-            const uvEn = document.getElementById('busuanzi_uv_en');
-            if (pv && uv && pvEn && uvEn && pv.textContent) {
-                pvEn.textContent = pv.textContent;
-                uvEn.textContent = uv.textContent;
-            } else {
-                setTimeout(syncBusuanzi, 200);
-            }
+    window.addEventListener("hashchange", routeFromHash);
+
+    /* ================= Language switching ================= */
+    function setLang(lang) {
+        document.body.classList.toggle("lang-zh", lang === "zh");
+        document.body.classList.toggle("lang-en", lang === "en");
+        document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+        document.querySelectorAll(".lang-btn").forEach(btn => {
+            btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+        });
+        try { localStorage.setItem("site-lang", lang); } catch (e) {}
+    }
+
+    /* ================= Theme (light / dark) ================= */
+    const themeBtn = document.getElementById("theme-toggle");
+    const iconMoon = document.getElementById("icon-moon");
+    const iconSun = document.getElementById("icon-sun");
+    function applyTheme(theme) {
+        document.documentElement.setAttribute("data-theme", theme);
+        iconMoon.style.display = theme === "dark" ? "none" : "";
+        iconSun.style.display = theme === "dark" ? "" : "none";
+    }
+    function toggleTheme() {
+        const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        applyTheme(next);
+        try { localStorage.setItem("site-theme", next); } catch (e) {}
+    }
+    themeBtn.addEventListener("click", toggleTheme);
+
+    /* ================= Back to top ================= */
+    const backTop = document.getElementById("back-top");
+    backTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+    window.addEventListener("scroll", () => {
+        backTop.classList.toggle("show", window.scrollY > 420);
+    }, { passive: true });
+
+    /* ================= Init ================= */
+    (function init() {
+        // theme: saved preference > system preference
+        let theme = null;
+        try { theme = localStorage.getItem("site-theme"); } catch (e) {}
+        if (!theme) {
+            theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
         }
-        syncBusuanzi();
-        // 默认确保初始页面正确且英文隐藏
-        if(document.querySelector('.nav-tab.active')) {
-            const defaultPage = document.querySelector('.nav-tab.active').getAttribute('data-page');
-            showPage(defaultPage);
-        } else {
-            showPage('profile');
-        }
-    });
+        applyTheme(theme);
+        window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+            let saved = null;
+            try { saved = localStorage.getItem("site-theme"); } catch (err) {}
+            if (!saved) applyTheme(e.matches ? "dark" : "light");
+        });
+
+        // language: saved preference > default zh
+        let lang = null;
+        try { lang = localStorage.getItem("site-lang"); } catch (e) {}
+        setLang(lang === "en" ? "en" : "zh");
+
+        // page from hash
+        routeFromHash();
+    })();
 </script>
 </body>
 </html>
