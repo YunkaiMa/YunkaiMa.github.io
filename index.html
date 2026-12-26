@@ -1222,7 +1222,7 @@
                 const tag = p.tag.filter(t => t.startsWith(lang + ":"))
                                  .map(t => `<span class="badge badge-tag">${t.split(":")[1]}</span>`).join("");
                 const note = lang === "zh" ? `<div class="paper-note">${p.note}</div>` : "";
-                const btn = lang === "zh" ? "下载 PDF" : "PDF";
+                const btn = lang === "zh" ? "查看论文" : "View Paper";
                 return `
                 <div class="paper-item">
                     <div class="paper-main">
